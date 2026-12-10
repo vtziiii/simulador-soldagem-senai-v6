@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v7
+# Simulador de Soldagem SENAI · v8
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,14 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte**: regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8
+
+- **Visão de frente durante o passe**: a câmera fica por cima, à frente da tocha, olhando para dentro do chanfro em V (raiz, enchimento e acabamento à vista) e acompanha o avanço; a tocha fica translúcida quando tampa a poça. Botão **Visão** (ou tecla **V**) alterna entre **Frente**, **Lateral** e **Livre**. Iluminação da chapa na 3G corrigida.
+- **Cordões em filete com textura nova**: escamas de solidificação que seguem a velocidade e o tecimento, pés do cordão fundindo nas duas chapas, brilho metálico, faixas de revenido na mesa e na alma, respingos no MAG, ilhas de silício e escória escura no MIG e no eletrodo.
+- **TIG remasterizado**: escamas "de moedas empilhadas" marcadas pelos toques da vareta, acabamento prateado com leve cor palha/dourada nas bordas, pés estreitos e sem respingos; o autógeno tem escamas mais finas e lisas.
+- **Esmerilhadeira (Preparar chapa)**: a chapa vem com carepa e óleo; arraste a esmerilhadeira 3D (disco girando, faíscas e som) para deixar o metal brilhante ~15 mm de cada lado da junta, com a porcentagem limpa na tela. Só limpa a superfície, não remove material. Soldar sem limpar gera poros e o defeito **Chapa sem limpeza** (vale para topo, acabamento do V e filetes; oxicorte não muda). Opção **Chapa já limpa** (ao lado de **Chapa suja (esmerilhar)**): a chapa já vem limpa, a esmerilhadeira é dispensada e não há penalidade. A escolha fica guardada.
+- **Resfriar peça**: ao terminar, a tenaz leva a peça até a cuba d'água, com vapor e chiado; o brilho some e a cor de revenido fica. Pode ser pulado.
 
 ## Novo na v7
 

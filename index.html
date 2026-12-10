@@ -1,5 +1,5 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
-<title>Simulador de Soldagem SENAI v7</title>
+<title>Simulador de Soldagem SENAI v8</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAKP0lEQVR4nOzdWWxU1x3H8f+dxTPjWTwzXgYvjHdjQzBeMRhDsIEkOOwUpyFR2lSq+pKqUl/73KqtRB/aqor62JcuaosiFBqJNlWLkBqHzTb7YowJNjbYjI1txrPdHrATO+AzHoNz77n3/j7KQ8JgRT7++t5z7mrx+zwEsBATAXAgDuBCHMCFOIALcQAX4gAuxAFciAO4EAdwIQ7gQhzAhTiAC3EAF+IALsQBXIgDuBAHcCEO4EIcwIU4gAtxABfiAC7EAVyIA7gQB3AhDuBCHMCFOIALcQAX4gAuCxmV1+vxe70Ouz3NbrNZrTZbGsP+PBKJTE9HpqPRSHj6cTg8+jAUGhsnQzJKHGlp1sqKsuLCYHZOZlamPzeQs6QvHxwafjAyOjz0oK//zpVrNyKRKBmApO+Ht7AO1lRVrK6sKC0pslqX5zchGo3d6L11+cr1i5evsWJIv/QZB9tlNNSuq69dm5e7gr5JA4P3Tp/rPnOuOxTS4a5HV3E47I7amjX1tdWlxYWSJJFSZFm+eev26bNd57suPQ4/Jr3QSRwmk9TUWPfGjlZvhprfDpu6/uPEvzs/P5tIyKR9eoijpnpN++vbAjlZJAY2ef34k3929VwijdN2HBVlJbvbdwRX5pN4+u/cPXb8xLUbvaRZWo3DbrexrcXm5vUmk7jH8RKJxH9PdX78yQmNLn01GQdbnX77W3s9HjdpATuM9vePjvdcvEJao7E42EHMjoO7G+vWkdZ8frbrL387xg6/knaYHQ4baURBfu4HP3i/vLSYNCg/d0Xduld6+26PP5ogjdBMHK2vNn/ncIfL5STNSk93NDXURaKRvttfkBZoI4533jqwbWuLyHPPFLFvoWpVuc+bcfHyVRKeBuJgZaxvqCEdYftHb4YG+hA9Dv2VMUMTfYgbB9sCH+7Yr8syZojfh7hxHNq/a2NTPeka68OZnn7pynUSkqBx7NzR2rZ1ExlAYbCAnT6+0dtH4hExjuYNDft2v0GGUVZaPDE5yc7FkGCEi6OuZu3bh/YpeTWGCKpWld0dGBy+P0IiEevIgd/nPXRglw6OZywV+5bZuszjdpFIBPoxsK3Fd9/tSHc4yJDY8VPWh1CbTIF2K2wS2qDBM2rLKCvLH43Gevv6SQyibDmCK/Nf2/4qGd7O11rZ+oXEIEocB/e2G3Cq8TyLxbJfmJWaED+P2pq1RYUrCZ4qLgqyASEBqB+H2Wze076DYJ7dO7ezTQipTf04Wrc0sxUswTyZft/WzRtJbSrH4XSm72jbTPAcNiwup8pXNqkcR9uWTXa7neA5bFg2N68nVakZh8Nub97YQMCxpWWDVdWZh5pxbNrYaNjjoalgx0zZOUhSj2pxsN8J9ptBkFSbqlfOqvY/bmyozdDIXUkq8mZ4GuqqSSWqxVG9ppIgBXXrVDsgpk4cbJFWUV5CkAI2UG6V7tZRJ4762rXswChBCthA1al0NF2dOJoaawlSVlujzrRDhTgC2Vn5ebkEKSsK5mdl+klxKsRRWCjK9QpaIUlSSXGQFKdCHGXavE1eXaoMmgpHZ8tLiwiWSJVBU3rLwc7O+30+giVig6b8hQ1Kx1FSpMK+Ux+UHzqldyvZWZkEL0T5oVM6jpxsUZ4WqjnKD53ScQQCiOMFKT90SseBy0VfmPJDp2gcbrfLsdjVPXYplG/qdkvDLrpvlvT/WpO4bJ2Qsx5R4G6iOiwn+/GzoWMD+EjBhxEqGofHtciNwsXmU0HTGTIS9guQIQ1m0GCB6Xx/ov5WPNlTSdgA6jaO5K/DMWAZz5j59pP0sVzvE0qRosc57Px9ikcaXCkZuowZbBA80gDvU7uyl9wqGofDwb0LIc90wWDPa1kYG4Q800Xep0kG8Jug6GbKwb9FxSHp+WVpS5JkKKwWRa+QUnbOwf3eZCeJ9cQjFaVTiPeRxWIlBQny6lDJLMVS+Xu2ogOWwHqTRXtPQE/EJmNDn033HV30b1qkad5Het5yvCRrTlN69Y9Js9ICLYmpgejwZ6QRWnpeijV/G2mcdYWW7hrX1huptf/KRZOik4aXhCctAZeW4ogNd5LGRQc+Je3Q0m4lMnhS6j5iCTRpdrXSqaHZKGlszpGIsKVgKqtBWBaYcwAX4gAuxAFciAO4EAdwIQ7gQhzAhTiAC3EAF+IALsQBXIgDuESJIyLjIeizxBkKUeKYkLMJnhJnKISJgxDHLHGGQpQ4BuLV2LPQ030KGwoSgyhxTJP7Urw9IRt6gsy+/YvxN9lQkBgE+mGMyflnYofHEivIkMYTgc7Ye+NyHglDrMsEp8h/Pt6Rmeh1S0MuyTAPb6HscTkwmhDuNRIiXkM6IpewfwjUhoNgwIU4gAtxABfiAC7J7/OQUrwZHlVeKqMbD0ZGQ2PjpBRF4wBtwW4FuBAHcCEO4EIcwIU4gAtxABfiAC7EAVyIA7gQxxynxeSw4NUNcxDHnEOlvrZ8nEyYgzhmZdrNbxZn7CnOIPgS4ph1uCLTZjblOtNqsnCHxCzE8USe07KtYPaGgF1F2HjMQhxPfK8q2/TlW8Qac5xsF0OAOJhKn219YO552ZIk7SnCm5GfQBz0/dXP3pv6+kqPFUtaxLEh4Cz3PvtawvQ089YCUe5JVJGh4zCR/F5l5oIf7cWexeBxbA9mFLjSFvwo6LGt9in6ElcBGTcOq4neKU92KTzWtMaNY1+xz2dPdqvwplyX38ZZ08oyW+OYdPDOuaQMGofLYjpYssisgq1pdxY+e6qFHQJ5u9z/+7bCV3yOBOl8SaOtt0Mum7fK/WxJsuhfay/0/vHaKIvAbpZacl1tBe41fgeL5upo+K83H5KEOHQn225pL0zp7Ks7zXx4VWaW3cJ2MezMy8wfTkXiPz83qPsyyJhxvLsq02pOdX/aUfbspPU3PcMj4TgZgOHiKHRbW1/iANenX4yfujdJxmC4ON6vzKIXdX8q+uGF+2QYxlqtsPVnXc7cOTY2e/h119BRNrVMQUKWf3nuXjiu8+XrfMbacsw/x9YzMnXk3NDodJwdrqjy2Sv9i1zj8+fro1dD02QkBtpysLXozDm2cCzxYc/9n/xvgJXB/pOtVH92ZvBhOJbka2+Mhf90fZQMxihxPD3H9mTdceVh+IP/9B/vH5v/aSiSYH3EEgvvMh7H4r84c0/W+yGv55kdDhsZwM6gtznX9YerI7/tHpqMLRABW51OxeL182YkX/ld93DPaJiMxxBzDnZ8sznX+aOT/Xcn2b6DuwE41jde5XO05H1tods5NPGvuxNkSIZ47BM7fxaajqVyKsRmko60FATds1vTB1PRH568M8m+1JAMMedgE88UT5JNJ+Sfnr43FX0yUZVl+VddQ4Ytg3CZ4PMGp6JHzg+xfzl6M3TBkFONrxhlQrokA5PRkXD0o1sh4240nsKjJoELuxXgQhzAhTiAC3EAF+IALsQBXIgDuBAHcCEO4EIcwIU4gAtxABfiAC7EAVyIA7gQB3AhDuBCHMCFOIALcQDX/wEAAP//DPUL9QAAAAZJREFUAwAELnJsUt6h1AAAAABJRU5ErkJggg==">
@@ -311,6 +311,14 @@ details.more.sect { margin-top: 16px; padding-top: 14px; border-top: 1px solid v
 .iconbtn { position: absolute; top: 10px; right: 98px; width: 36px; height: 36px; border-radius: 8px; border: 0; background: rgba(16,14,12,.6); color: var(--fg); font-size: 18px; cursor: pointer; display: grid; place-items: center; }
 .iconbtn[aria-pressed="false"] { color: var(--muted); text-decoration: line-through; }
 .iconbtn[hidden] { display: none; }
+.viewbtn { top: 52px; width: auto; min-width: 36px; padding: 0 10px; font-family: var(--f-display); font-size: 13px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
+.prepRow { display: flex; align-items: center; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+.prepRow[hidden] { display: none; }
+.prepChips { flex: 0 1 auto; } .prepChips button { flex: 0 1 auto; min-height: 32px; padding: 4px 10px; font-size: 12.5px; }
+.prepPct { font-size: 12.5px; color: var(--muted); } .prepPct.ok { color: var(--ok); } .prepPct.bad { color: var(--warn); }
+.stagebtn { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); pointer-events: auto; font-family: var(--f-display); font-size: 15px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; background: rgba(16,14,12,.85); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 16px; cursor: pointer; }
+.stagebtn[hidden] { display: none; }
+body.prepping .pads, body.prepping #hudBottom, body.prepping #hudTL, body.prepping #hudArc { display: none !important; }
 .intro .panelbox { padding: 10px 14px; }
 .toast { border: 0; background: rgba(16,14,12,.92); top: 78px; max-width: min(520px, calc(100% - 200px)); }
 .grade { font-size: 72px; }
@@ -449,6 +457,9 @@ body.fil.touch .hud-bottom { gap: 4px; }
             <button id="bFinishPad" class="tonly wide" aria-label="Finalizar o passe">Finalizar passe</button>
           </div>
           <button class="iconbtn" id="bSound" hidden aria-pressed="true" aria-label="Som do arco: ligado" title="Som do arco">♪</button>
+          <button class="iconbtn viewbtn" id="bView" hidden aria-label="Visão da câmera (tecla V muda)" title="Visão da câmera (V)">Frente</button>
+          <button class="stagebtn" id="bPrepDone" hidden>Concluir preparação</button>
+          <button class="stagebtn" id="bSkipCool" hidden>Pular resfriamento</button>
           <div class="toast" id="toast" role="status" aria-live="polite"></div>
           <div class="intro" id="intro"><div class="panelbox">Ajuste a máquina pela EPS e use <b>Iniciar passe</b>. Antes disso, arraste para girar a vista.</div></div>
         </div>
@@ -503,6 +514,7 @@ body.fil.touch .hud-bottom { gap: 4px; }
             <button class="btn primary" id="btnFinish" disabled>Finalizar passe</button>
             <button class="btn ghost" id="btnClear">Limpar chapa</button>
           </div>
+          <div class="prepRow" id="prepRow" hidden><div class="chips prepChips" id="prepChoice" role="group" aria-label="Estado da chapa"><button type="button" data-v="suja" aria-pressed="true">Chapa suja (esmerilhar)</button><button type="button" data-v="limpa" aria-pressed="false">Chapa já limpa</button></div><button class="btn ghost" id="btnPrep">Preparar chapa</button><span class="prepPct" id="prepPct"></span></div>
         </div>
         <details class="card more" id="cardMore">
           <summary>Mais opções</summary>
@@ -510,6 +522,7 @@ body.fil.touch .hud-bottom { gap: 4px; }
             <label><input type="checkbox" id="chkPace" checked> Anel de ritmo</label>
             <label><input type="checkbox" id="chkHelmet" checked> Lente de escurecimento</label>
             <label><input type="checkbox" id="chkSound" checked> Som do arco</label>
+            <label><input type="checkbox" id="chkScale" checked> Chapa com carepa (esmerilhar antes)</label>
           </div>
           <div class="gfx"><label for="selGfx">Gráficos</label>
             <select id="selGfx"><option value="auto">Automático</option><option value="alta">Alta qualidade</option><option value="media">Equilibrado (celular)</option><option value="leve">Leve (PC sem placa de vídeo)</option></select></div>
@@ -524,6 +537,7 @@ body.fil.touch .hud-bottom { gap: 4px; }
             <li><b>Filetes (1F–4F):</b> <kbd>A</kbd> / <kbd>D</kbd> (ou ◀ Trab. ▶) mudam o ângulo de trabalho; 45° divide o canto ao meio. Aponte o arco para o canto (lateral 0).</li>
             <li><b>Fim da junta:</b> pare meio segundo para encher a cratera antes de soltar.</li>
             <li><b>TIG com vareta:</b> <kbd>F</kbd> a cada ~2 mm. <b>Eletrodo:</b> <kbd>R</kbd> troca quando acaba.</li>
+            <li><b>Antes de soldar:</b> Preparar chapa: esmerilhe ~15 mm de cada lado da junta até o metal brilhar. <b>Visão:</b> <kbd>V</kbd> (ou o botão na cena) alterna Frente, Lateral e Livre.</li>
             <li><b>Celular:</b> arraste o dedo na chapa ou use Gatilho e Avançar; fora do passe, deslize na vertical para rolar e na horizontal para girar a vista.</li>
           </ul>
         </details>
@@ -549,6 +563,7 @@ body.fil.touch .hud-bottom { gap: 4px; }
         <div class="evalActions">
           <button class="btn primary" id="btnAgain">Novo passe</button>
           <button class="btn" id="btnSlag" hidden>Remover escória</button>
+          <button class="btn" id="btnCool" hidden>Resfriar peça</button>
           <button class="btn" id="btnDefQuiz">Quiz sobre estes defeitos</button>
         </div>
         <details class="more sect" id="evDetails">
@@ -1115,7 +1130,7 @@ GFX.tier = GFX.pref === 'auto' ? autoTier() : GFX.pref;
 const stage = $('stage'), canvas = $('c');
 let ok3d = !!(window.THREE && window.THREE.OrbitControls);
 let T, renderer, scene, camera, controls, work, J, FJ, underFill, pivot, tools = {}, rod, glow, arcLight, arcFill, arcCol, paceRing, plateG, smoke = [], dust, siIM;
-let beadIM, glowIM, haloIM, slagIM, poreIM, spatIM, holeIM, ucIM, sparks, spotLight;
+let beadIM, glowIM, haloIM, halo2IM, slagIM, poreIM, spatIM, holeIM, ucIM, sparks, spotLight;
 const MM = 1 / 30;
 const MAXP = 140, MAXS = 700;
 if (!ok3d) stage.insertAdjacentHTML('beforeend', '<div class="err"><div>Não foi possível carregar a biblioteca 3D (sem internet ou rede bloqueada).<br>A ficha EPS e os quizzes continuam funcionando.<br><button class="btn" onclick="location.reload()">Tentar de novo</button></div></div>');
@@ -1159,6 +1174,7 @@ function init3D() {
   pivot = new T.Group(); FJ.add(pivot);
   tools.tig = buildTIG(); tools.mig = buildMIG(); tools.mag = buildMIG(); tools.mma = buildMMA(); tools.oxi = buildOXY();
   Object.values(tools).forEach(t => { t.group.traverse(o => { if (o.isMesh) o.castShadow = true; }); pivot.add(t.group); });
+  ['tig', 'mig', 'mag', 'mma'].forEach(k => { const t = tools[k]; t.mats = []; const cl = m => { const c = m.clone(); c.userData.tr = m.transparent; c.userData.op = m.opacity; t.mats.push(c); return c; }; t.group.traverse(o => { if (o.isMesh) o.material = Array.isArray(o.material) ? o.material.map(cl) : cl(o.material); }); });
   rod = buildRod(); FJ.add(rod);
   // arco
   const glowCv = document.createElement('canvas'); glowCv.width = glowCv.height = 128;
@@ -1181,6 +1197,7 @@ function init3D() {
   sparks = new T.LineSegments(sg, new T.LineBasicMaterial({ vertexColors: true, transparent: true, blending: T.AdditiveBlending, depthWrite: false }));
   sparks.frustumCulled = false; scene.add(sparks);
   sparks.userData = { p: new Float32Array(MAXS * 3), vel: new Float32Array(MAXS * 3), life: new Float32Array(MAXS), max: new Float32Array(MAXS), i: 0 };
+  buildCoolFX(); PREP.grinder = buildGrinder(); grinderRest();
   applyGfx(GFX.tier, true);
   new ResizeObserver(resize).observe(stage); resize();
 }
@@ -1391,7 +1408,7 @@ function makeMaterials() {
     rubber: M(0x1b1c1f, 0, 0.72), rubber2: M(0x26282c, 0, 0.6), ceramic: M(0xe6bfae, 0, 0.62, { side: T.DoubleSide }),
     tungsten: M(0xa3a8ae, 1, 0.28), brass: M(0xc9a04c, 1, 0.32), copper: M(0xc7754d, 1, 0.3), copperNoz: M(0xc7754d, 1, 0.3, { side: T.DoubleSide }),
     steel: M(0xbfc3c8, 1, 0.35), red: M(0xb3261e, 0.1, 0.45), yellow: M(0xe3a812, 0.05, 0.45),
-    bead: M(0xffffff, 0.92, 0.3, { bumpMap: bump, bumpScale: 0.004 }), slag: M(0xffffff, 0.1, 0.55, { bumpMap: bump, bumpScale: 0.012 }), pore: M(0x0c0b0a, 0.2, 0.9), spat: M(0x7d8086, 0.85, 0.5),
+    bead: M(0xffffff, 0.92, 0.3, { bumpMap: bump, bumpScale: 0.004 }), slag: M(0xffffff, 0.1, 0.55, { bumpMap: bump, bumpScale: 0.012 }), pore: M(0x0c0b0a, 0.2, 0.9), spat: M(0x47464a, 0.7, 0.55),
     chalk: M(0xf2f0ea, 0, 0.95), post: M(0x2b2f34, 0.6, 0.45),
     rod: M(0xc9ced3, 1, 0.25, { emissive: 0x000000 }), rodTip: M(0xc9ced3, 1, 0.3, { emissive: 0x000000 }),
     concrete: M(0xffffff, 0, 0.92, { map: concreteTex() }), bench: M(0xffffff, 0.65, 0.55, { map: benchTex() }),
@@ -1402,6 +1419,8 @@ function makeMaterials() {
   };
   ['rubber', 'rubber2'].forEach(k => { mat[k].bumpMap = bump; mat[k].bumpScale = 0.006; });
   mat.ceramic.bumpMap = bump; mat.ceramic.bumpScale = 0.004;
+  mat.beadLive = mat.bead.clone(); patchBead(mat.beadLive, false);
+  mat.slag.roughness = 0.42; mat.slag.metalness = 0.05; patchBead(mat.slag, true);
   mat.concrete.map.repeat.set(7, 6); mat.bench.map.repeat.set(1.6, 1);
   mat.concrete.roughnessMap = concreteRough(); mat.concrete.roughnessMap.repeat.set(5, 4); mat.concrete.roughness = 1; mat.concrete.bumpMap = noiseBump(9000, 512); mat.concrete.bumpMap.repeat.set(20, 18); mat.concrete.bumpScale = 0.05;
   mat.bench.bumpMap = bump; mat.bench.bumpScale = 0.02;
@@ -1508,7 +1527,7 @@ function buildRod() {
 }
 function updateRod(dt, tx, tz) {
   const show = S.proc === 'tig' && !tigAuto() && (S.armed || S.done);
-  rod.visible = show; if (!show) return;
+  rod.visible = show && !window.__hideTools; if (!show) return;
   const { body, tip, tag } = rod.userData;
   const r = (+settings.tig.fill / 2) * MM;
   S.dabT = Math.max(0, S.dabT - dt);
@@ -1677,9 +1696,6 @@ function buildWorkshop() {
   // ferramentas na bancada: máscara, esmerilhadeira, picadeira
   const hm = lathe([[0, 3.2], [2.6, 3], [3.8, 1.6], [4.1, -1], [3.6, -3], [0, -3.2]], mat.helmet, 32); hm.scale.set(1, 1, 0.7); hm.rotation.x = -Math.PI / 2 + 0.25; hm.position.set(15, BENCH_Y + 2.3, -9); hm.castShadow = true; W.add(hm);
   box(3.4, 1.4, 0.3, new T.MeshStandardMaterial({ color: 0x163024, metalness: 0.6, roughness: 0.15 }), 15, BENCH_Y + 3.6, -6.5, W).rotation.x = -0.9;
-  const gr = new T.Mesh(new T.CylinderGeometry(1.1, 1.2, 9, 20), mat.dark); gr.rotation.z = Math.PI / 2; gr.position.set(-6, BENCH_Y + 1.2, 8); gr.castShadow = true; W.add(gr);
-  const gh = new T.Mesh(new T.CylinderGeometry(1.5, 1.5, 2, 20), mat.post); gh.position.set(-1, BENCH_Y + 1.5, 8); W.add(gh);
-  const disc = new T.Mesh(new T.CylinderGeometry(3.2, 3.2, 0.2, 32), new T.MeshStandardMaterial({ color: 0x55504a, roughness: 0.8 })); disc.position.set(-1, BENCH_Y + 0.6, 8); W.add(disc);
   box(6, 0.5, 0.6, new T.MeshStandardMaterial({ color: 0x7a4b2a, roughness: 0.7 }), 12, BENCH_Y + 0.3, 8, W);
   box(0.6, 0.7, 3.4, mat.steel, 15.2, BENCH_Y + 0.4, 8, W);
   // posicionador (coluna + braço) para 2G, 3G e 4G
@@ -1708,22 +1724,25 @@ function buildPlates() {
   while (plateG.children.length) plateG.remove(plateG.children[0]);
   const p = P(), tU = p.t * MM, gU = gapOf() * MM, len = (L + 36) * MM, wd = 1.5;
   const m = S.proc === 'tig' ? mat.plateSS : mat.plateCS;
+  const pk = S.proc + S.pos + S.joint + (S.proc === 'tig' ? settings.tig.fill : '');
+  const pk2 = S.proc + S.pos + S.joint; // trocar só a vareta/autógena não desfaz a esmerilhada
+  if (pk2 !== PREP.key) { PREP.key = pk2; prepReset(); } else { PREP.dirty = true; prepUI(); }
   if (S.proc === 'oxi') { buildOxiPlate(p, m); updatePositioner(); return; }
   if (p.fil) { // T: flange na horizontal (y = 0 é a face), alma sobe pelo lado z < 0 e o cordão fica no canto, lado z > 0
     const tF = Math.max(p.t, 4) * MM, zb = 1.0, zf = 1.7, wh = 1.7;
     const fl = new T.Mesh(new T.BoxGeometry(len, tF, zb + zf, 140, 1, 12), m[1]); fl.position.set((L / 2) * MM, -tF / 2, (zf - zb) / 2);
     const wb = new T.Mesh(new T.BoxGeometry(len, wh, tF), m[0]); wb.position.set((L / 2) * MM, wh / 2, -tF / 2);
-    [fl, wb].forEach(o => { o.receiveShadow = o.castShadow = true; plateG.add(o); });
+    [fl, wb].forEach(o => { o.receiveShadow = o.castShadow = true; o.userData.plate = true; plateG.add(o); });
   } else if (p.vj) [-1, 1].forEach(sgn => { // chanfro em V: chapas com bisel esmerilhado e nariz
     const o = new T.Mesh(vPlateGeom(p.vj, sgn, len, wd), [m[0], S.proc === 'tig' ? mat.bevelSS : mat.bevelCS]);
-    o.receiveShadow = o.castShadow = true; plateG.add(o);
+    o.receiveShadow = o.castShadow = true; o.userData.plate = true; plateG.add(o);
   });
   else [-1, 1].forEach((sgn, k) => {
     const b = new T.Mesh(new T.BoxGeometry(len, tU, wd, 140, 1, 8), m[k]);
-    b.position.set((L / 2) * MM, -tU / 2, sgn * (wd / 2 + gU / 2)); b.receiveShadow = true; b.castShadow = true; plateG.add(b);
+    b.position.set((L / 2) * MM, -tU / 2, sgn * (wd / 2 + gU / 2)); b.receiveShadow = true; b.castShadow = true; b.userData.plate = true; plateG.add(b);
   });
   // calços sob a chapa (posição plana sobre a bancada)
-  if (S.pos === '1G') [12, L - 12].forEach(x => { const h = -BENCH_Y - tU; const c = new T.Mesh(new T.BoxGeometry(0.7, h, 3.8), mat.post); c.position.set(x * MM, -tU - h / 2, 0); c.receiveShadow = c.castShadow = true; plateG.add(c); });
+  if (S.pos === '1G') [12, L - 12].forEach(x => { const h = -BENCH_Y - tU; const c = new T.Mesh(new T.BoxGeometry(0.7, h, 3.8), mat.post); c.position.set(x * MM, -tU - h / 2, 0); c.receiveShadow = c.castShadow = true; c.userData.calco = true; plateG.add(c); });
   // pontos de solda (ponteamento) e marcas de giz de início e fim
   [-8, L + 8].forEach(x => {
     const tk = new T.Mesh(new T.SphereGeometry(1, 16, 10), mat.bead);
@@ -1744,28 +1763,32 @@ function buildPlates() {
 }
 
 // ---------- malhas instanciadas do cordão ----------
+const HALO = { b: -9, w: 0, k: 1 };
 function buildInstanced() {
   const sph = new T.SphereGeometry(1, 18, 10);
-  beadIM = new T.InstancedMesh(sph, mat.bead, NB); beadIM.castShadow = true; beadIM.receiveShadow = true;
+  const bsph = new T.SphereGeometry(1, 24, 12); bsph.setAttribute('aRip', new T.InstancedBufferAttribute(new Float32Array(NB * 4), 4));
+  beadIM = new T.InstancedMesh(bsph, mat.beadLive, NB); beadIM.castShadow = true; beadIM.receiveShadow = true;
   glowIM = new T.InstancedMesh(sph, new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, blending: T.AdditiveBlending, depthWrite: false }), NB);
-  haloIM = new T.InstancedMesh(new T.CylinderGeometry(1, 1, 0.001, 20), new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.55, depthWrite: false }), NB);
-  slagIM = new T.InstancedMesh(sph, mat.slag, NB);
+  const hg = new T.PlaneGeometry(1, 1); hg.rotateX(-Math.PI / 2);
+  const hm = new T.MeshStandardMaterial({ map: tintStripTex(), color: 0xffffff, metalness: 0.55, roughness: 0.45, transparent: true, opacity: 0.85, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -1 });
+  haloIM = new T.InstancedMesh(hg, hm, NB); halo2IM = new T.InstancedMesh(hg, hm, NB); // faixa de revenido (2ª: face da alma no filete)
+  slagIM = new T.InstancedMesh(bsph, mat.slag, NB);
   poreIM = new T.InstancedMesh(new T.SphereGeometry(1, 10, 8), mat.pore, MAXP);
   spatIM = new T.InstancedMesh(new T.SphereGeometry(1, 8, 6), mat.spat, 300);
   holeIM = new T.InstancedMesh(new T.CircleGeometry(1, 20), new T.MeshBasicMaterial({ color: 0x050505 }), NB);
-  siIM = new T.InstancedMesh(new T.SphereGeometry(1, 10, 6), new T.MeshStandardMaterial({ color: 0x4a2a10, metalness: 0.1, roughness: 0.12 }), 90); siIM.frustumCulled = false; FJ.add(siIM);
+  siIM = new T.InstancedMesh(new T.SphereGeometry(1, 10, 6), new T.MeshStandardMaterial({ color: 0x110b07, metalness: 0.05, roughness: 0.05 }), 90); siIM.frustumCulled = false; FJ.add(siIM);
   for (let i = 0; i < 90; i++) siIM.setMatrixAt(i, new T.Matrix4().makeScale(0, 0, 0));
   ucIM = new T.InstancedMesh(new T.BoxGeometry(1, 1, 1), new T.MeshStandardMaterial({ color: 0x2a2624, roughness: 0.9 }), NB * 2);
-  [beadIM, glowIM, haloIM, slagIM, poreIM, spatIM, holeIM, ucIM].forEach(m => { m.frustumCulled = false; FJ.add(m); });
+  [beadIM, glowIM, haloIM, halo2IM, slagIM, poreIM, spatIM, holeIM, ucIM].forEach(m => { m.frustumCulled = false; FJ.add(m); });
   const c = new T.Color(1, 1, 1);
-  for (let i = 0; i < NB; i++) { beadIM.setColorAt(i, c); glowIM.setColorAt(i, c); haloIM.setColorAt(i, c); slagIM.setColorAt(i, c); }
+  for (let i = 0; i < NB; i++) { beadIM.setColorAt(i, c); glowIM.setColorAt(i, c); haloIM.setColorAt(i, c); halo2IM.setColorAt(i, c); slagIM.setColorAt(i, c); }
   hideAll(); buildDoneFX();
 }
 function hideAll() {
-  for (let i = 0; i < NB; i++) { beadIM.setMatrixAt(i, ZERO); glowIM.setMatrixAt(i, ZERO); haloIM.setMatrixAt(i, ZERO); slagIM.setMatrixAt(i, ZERO); holeIM.setMatrixAt(i, ZERO); ucIM.setMatrixAt(i * 2, ZERO); ucIM.setMatrixAt(i * 2 + 1, ZERO); }
+  for (let i = 0; i < NB; i++) { beadIM.setMatrixAt(i, ZERO); glowIM.setMatrixAt(i, ZERO); haloIM.setMatrixAt(i, ZERO); halo2IM.setMatrixAt(i, ZERO); slagIM.setMatrixAt(i, ZERO); holeIM.setMatrixAt(i, ZERO); ucIM.setMatrixAt(i * 2, ZERO); ucIM.setMatrixAt(i * 2 + 1, ZERO); }
   for (let i = 0; i < MAXP; i++) poreIM.setMatrixAt(i, ZERO);
   for (let i = 0; i < 300; i++) spatIM.setMatrixAt(i, ZERO);
-  [beadIM, glowIM, haloIM, slagIM, poreIM, spatIM, holeIM, ucIM].forEach(m => m.instanceMatrix.needsUpdate = true);
+  [beadIM, glowIM, haloIM, halo2IM, slagIM, poreIM, spatIM, holeIM, ucIM].forEach(m => m.instanceMatrix.needsUpdate = true);
 }
 
 // ---------- câmera ----------
@@ -1793,7 +1816,7 @@ function setPosition(pos) {
   S.pos = pos; const c = CAM[pos];
   work.rotation.set(c.rot[0], c.rot[1], c.rot[2], c.ord || 'ZYX');
   FJ.rotation.set(isFil(pos) ? Math.PI / 4 : 0, 0, 0);
-  if (underFill) underFill.intensity = pos === '4F' ? 0.85 : 0;
+  if (underFill) underFill.intensity = { '4F': 0.85, '3G': 0.8, '3F': 0.45, '2G': 0.4, '4G': 0.3 }[pos] || 0; // as faces verticais e de baixo não recebem a luminária do teto
   work.position.set(0, LIFT[pos] + (S.proc === 'oxi' ? OXI_LIFT : 0), 0);
   work.updateMatrixWorld(true);
   buildPlates();
@@ -1810,7 +1833,7 @@ function resize() {
   const w = stage.clientWidth, h = stage.clientHeight;
   if (!w || !h) return; // aba oculta: evita câmera com proporção inválida
   renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = camera.aspect < 0.9 ? 55 : 40; camera.updateProjectionMatrix();
-  if (S.armed && J) weldCam();
+  if ((S.armed || PREP.on) && J && (S.view === 'lateral' || S.proc === 'oxi')) weldCam();
 }
 
 // ============ controles de entrada ============
@@ -1831,7 +1854,9 @@ function updatePointer(e) {
 }
 function bindInput() {
   canvas.addEventListener('pointerdown', e => {
+    if (PREP.on) { if (e.pointerType === 'mouse' && e.button !== 0) return; e.preventDefault(); if (pointerId !== null && pointerId !== e.pointerId) return; pointerId = e.pointerId; try { canvas.setPointerCapture(e.pointerId); } catch (er) {} audioInit(); prepPointer(e); PREP.pDown = true; return; }
     if (!S.armed) return;
+    if (e.pointerType === 'mouse' && e.button !== 0) return; // botão direito: girar a vista no modo Livre
     e.preventDefault();
     if (pointerId !== null && pointerId !== e.pointerId) return; // segundo dedo na tela não rouba o arco do primeiro
     pointerId = e.pointerId;
@@ -1840,14 +1865,16 @@ function bindInput() {
     audioInit(); strike();
   });
   canvas.addEventListener('pointermove', e => {
+    if (PREP.on) { if (pointerId === e.pointerId || (pointerId === null && e.pointerType === 'mouse')) prepPointer(e); return; }
     if (!S.armed) return;
     if (pointerId === e.pointerId || (pointerId === null && e.pointerType === 'mouse')) updatePointer(e);
   });
-  const up = e => { if (e.pointerId !== pointerId) return; pointerId = null; if (S.arcOn) quench('release'); };
+  const up = e => { if (e.pointerId !== pointerId) return; pointerId = null; PREP.pDown = false; if (S.arcOn) quench('release'); };
   canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
   canvas.addEventListener('wheel', e => { if (!S.armed) return; e.preventDefault(); S.arc = clamp(S.arc + Math.sign(e.deltaY) * P().arcTap, 0, P().gMax); }, { passive: false });
   window.addEventListener('keydown', e => {
     const k = e.key.toLowerCase();
+    if (PREP.on) { if (['arrowleft', 'arrowright', 'arrowup', 'arrowdown', ' '].includes(k)) e.preventDefault(); if (e.repeat) return; keys[k] = true; if (k === ' ') audioInit(); if (k === 'v') cycleView(); if (k === 'escape' || k === 'enter') finishPrep(); return; }
     if (!S.armed) return;
     if (['arrowleft', 'arrowright', 'arrowup', 'arrowdown', ' '].includes(k)) e.preventDefault();
     if (e.repeat) return;
@@ -1857,6 +1884,7 @@ function bindInput() {
     if (k === 's') { S.arc = clamp(S.arc + P().arcTap, 0, P().gMax); unstick(); }
     if (k === 'f') dab();
     if (k === 'r') swapElectrode();
+    if (k === 'v') cycleView();
     if (S.proc === 'oxi') { if (k === 'c' || k === 'o') { audioInit(); oxiValve(k); } if (k === 'i') oxiIgnite(); }
   });
   window.addEventListener('keyup', e => { const k = e.key.toLowerCase(); keys[k] = false; if (k === ' ' && S.arcOn) quench('release'); });
@@ -1923,6 +1951,7 @@ function dab() {
   if (S.proc !== 'tig' || tigAuto()) return;
   S.dabT = 0.16;
   if (!S.arcOn) return;
+  S.dabs.push(S.x);
   const p = P(), D0 = 1 / p.v0, b = binOf(S.x + 1.5), vol = Math.pow(+settings.tig.fill / 1.6, 2);
   S.rodUsed += 3 * vol; S.rodHeat = 1; if (S.stats) S.stats.dabs++;
   [[-1, 0.25], [0, 0.5], [1, 0.25]].forEach(([o, w]) => { const i = b + o; if (i >= 0 && i < NB) { bins.D[i] += D0 * 1.7 * vol * w; if (bins.dt[i] <= 0) addBin(i, 0.001, lastPh || physics()); } });
@@ -1934,7 +1963,7 @@ function resetPass() {
   clearBins();
   Object.assign(S, { arcOn: false, stuck: false, needSwap: false, x: -6, lat: 0, tx: -6, tlat: 0, arc: P().arc0 * 1.15, vS: 0, vk: 0,
     t: 0, arcTime: 0, started: false, startX: 0, interrupts: [], lastOff: null, endDwell: 0, crater: false, cons: 0, tungDirty: false,
-    tungEvents: [], ccpHeat: 0, sticks: 0, autoFinishAt: -1, driftV: 0, pores: [], spatter: 0, spatterList: [], dabT: 0, slagRemoved: false, slagAnim: 0, rodUsed: 0, rodHeat: 0, islands: [], dwell: 0, dwX: -99, melt: 0, holes: [], still: false, meltWarn: false });
+    tungEvents: [], ccpHeat: 0, sticks: 0, autoFinishAt: -1, driftV: 0, pores: [], spatter: 0, spatterList: [], dabT: 0, slagRemoved: false, slagAnim: 0, rodUsed: 0, rodHeat: 0, islands: [], dabs: [], hot: 0, heat: 0, dwell: 0, dwX: -99, melt: 0, holes: [], still: false, meltWarn: false });
   S.stats = { speedIn: 0, paceIn: 0, arcIn: 0, angIn: 0, moving: 0, spdLo: 0, spdHi: 0, arcLo: 0, arcHi: 0, angLo: 0, angHi: 0, wkIn: 0, wkLo: 0, wkHi: 0, latOff: 0, dabs: 0 };
   if (ok3d) { hideAll(); if (doneIM) drawDone(); tools.mma.setLen(0); for (let i = 0; i < 90; i++) siIM.setMatrixAt(i, ZERO); siIM.instanceMatrix.needsUpdate = true; }
   $('bSharpen').hidden = true;
@@ -2047,11 +2076,14 @@ function stepSim(dt) {
   if (S.x > -2 && S.x < L + 2 && Math.random() < ph.poro * dt && S.pores.length < MAXP) {
     S.pores.push({ x: S.x, b: binOf(S.x), off: (Math.random() - 0.5) * 0.6, r: 0.25 + Math.random() * 0.35 });
   }
+  // chapa sem limpeza: a carepa e o óleo liberam gases na poça
+  if (prepApplies() && S.x > 0 && S.x < L && S.pores.length < MAXP) { const cl = prepCleanAt(S.x); if (cl < 0.6 && Math.random() < (1 - cl) * 0.45 * dt) S.pores.push({ x: S.x, b: binOf(S.x), off: (Math.random() - 0.5) * 0.7, r: 0.2 + Math.random() * 0.3 }); }
   const sr = ph.spat * (0.6 + (1 - ph.stab));
   if (Math.random() < sr * dt) {
     S.spatter++;
     if (S.spatterList.length < 300) { const sg = Math.random() < 0.5 ? -1 : 1; S.spatterList.push({ x: S.x + (Math.random() - 0.5) * 16, lat: sg * (p.w0 / 2 + 1 + Math.random() * 14), r: 0.25 + Math.random() * 0.45 }); }
   }
+  if (S.proc === 'mag' && S.spatterList.length < 300 && Math.random() < 1.4 * dt) { const sg = Math.random() < 0.5 ? -1 : 1; S.spatterList.push({ x: S.x + (Math.random() - 0.5) * 8, lat: sg * (p.w0 / 2 + 0.6 + Math.random() * 5), r: 0.14 + Math.random() * 0.2 }); } // respingos finos típicos do MAG (não contam como defeito)
   emitSparks(dt, ph); emitSmoke(dt, ph);
   if (S.proc === 'mag' && S.x > 0 && S.x < L && S.islands.length < 90 && Math.random() < (settings.mag.gas === 'co2' ? 3.2 : 1.8) * dt) S.islands.push({ x: S.x - 2, b: binOf(S.x - 2), off: (Math.random() - 0.5) * 0.7, r: 0.35 + Math.random() * 0.5 });
   // estatísticas
@@ -2086,17 +2118,19 @@ function updateVisuals(dt) {
   const p = P();
   // decaimento térmico
   for (let b = 0; b < NB; b++) bins.T[b] *= Math.exp(-dt / 1.6);
+  if (!S.armed) { S.hot = Math.max(0, (S.hot || 0) - dt / 6); S.heat = Math.max(0, (S.heat || 0) - dt / 120); }
+  ripFill(p); beadLook(); const aR = beadIM.geometry.attributes.aRip.array;
   // cordão
-  const tint = S.proc === 'mig' ? [0.5, 0.51, 0.53] : isWire(S.proc) ? [0.6, 0.62, 0.64] : S.proc === 'tig' ? [0.86, 0.84, 0.78] : [0.7, 0.72, 0.74];
-  let lastB = -1, lastHot = -1;
+  const tint = S.proc === 'mig' ? [0.42, 0.43, 0.45] : isWire(S.proc) ? [0.4, 0.415, 0.44] : S.proc === 'tig' ? [0.86, 0.84, 0.78] : [0.7, 0.72, 0.74];
+  let lastB = -1, lastHot = -1; HALO.b = -9;
   const rootLive = p.vj && p.pass === 'raiz';
   for (let b = 0; b < NB; b++) {
     const g = binGeom(b);
     if (rootLive && (!g || g.rD < 0.05 || g.burn)) rootIM.setMatrixAt(b, ZERO);
     if (g && g.rD >= 0.05) lastB = b;
     if (bins.T[b] > 0.05) lastHot = b;
-    if (g && S.holes.length && S.holes.some(h => Math.abs(g.x - h.x) < h.r + 1.5)) { beadIM.setMatrixAt(b, ZERO); glowIM.setMatrixAt(b, ZERO); haloIM.setMatrixAt(b, ZERO); slagIM.setMatrixAt(b, ZERO); holeIM.setMatrixAt(b, ZERO); ucIM.setMatrixAt(b * 2, ZERO); ucIM.setMatrixAt(b * 2 + 1, ZERO); continue; }
-    if (!g || g.rD < 0.05) { beadIM.setMatrixAt(b, ZERO); glowIM.setMatrixAt(b, ZERO); haloIM.setMatrixAt(b, ZERO); slagIM.setMatrixAt(b, ZERO); holeIM.setMatrixAt(b, ZERO); ucIM.setMatrixAt(b * 2, ZERO); ucIM.setMatrixAt(b * 2 + 1, ZERO); continue; }
+    if (g && S.holes.length && S.holes.some(h => Math.abs(g.x - h.x) < h.r + 1.5)) { beadIM.setMatrixAt(b, ZERO); glowIM.setMatrixAt(b, ZERO); haloIM.setMatrixAt(b, ZERO); halo2IM.setMatrixAt(b, ZERO); slagIM.setMatrixAt(b, ZERO); holeIM.setMatrixAt(b, ZERO); ucIM.setMatrixAt(b * 2, ZERO); ucIM.setMatrixAt(b * 2 + 1, ZERO); continue; }
+    if (!g || g.rD < 0.05) { beadIM.setMatrixAt(b, ZERO); glowIM.setMatrixAt(b, ZERO); haloIM.setMatrixAt(b, ZERO); halo2IM.setMatrixAt(b, ZERO); slagIM.setMatrixAt(b, ZERO); holeIM.setMatrixAt(b, ZERO); ucIM.setMatrixAt(b * 2, ZERO); ucIM.setMatrixAt(b * 2 + 1, ZERO); continue; }
     const x = g.x * MM, z = g.lat * MM, w = g.w * MM, h = Math.min(Math.max(0.15, g.h), p.hmax * 2) * MM; // limite visual: parado, o acúmulo de arame não vira uma parede
     const fe = p.fil ? filEll(g) : null, ve = p.vj ? vEll(g) : null, fb = fe ? fe.b * MM : ve ? ve.b * MM : h, fa = fe ? fe.a * MM : ve ? ve.a * MM : w / 2, fz = fe ? fe.c * MM : z, fy = ve ? ve.y * MM : 0;
     if (g.burn) {
@@ -2104,13 +2138,14 @@ function updateVisuals(dt) {
       setInst(holeIM, b, x, p.vj ? -(p.vj.t - p.vj.rf) * MM + 0.003 : 0.003, z, 1.26 * MM, Math.max(p.gap, 1.6) * MM, 1, -Math.PI / 2);
     } else {
       holeIM.setMatrixAt(b, ZERO);
-      setInst(beadIM, b, x, fy, fz, 1.45 * MM, fb, fa, 0, -0.32);
+      setInst(beadIM, b, x, fy, fz, 1.6 * MM, fb, fa, 0, -0.16);
+      aR[b * 4] = RIP.ph[b]; aR[b * 4 + 1] = RIP.inv[b]; aR[b * 4 + 2] = RIP.cv[b]; aR[b * 4 + 3] = clamp((g.rE - 0.85) / 1.1, 0, 1);
       const band = 0.9 + 0.1 * Math.sin(b * 2.3);
       if (S.proc === 'tig' && g.gq < 0.65) _c.setRGB(0.32 * band, 0.31 * band, 0.3 * band);
       else if (S.proc === 'tig') {
         // película de óxido no inox: prata → palha → dourado → azul conforme o aporte de calor
         const e = clamp((g.rE - 0.9) / 1.1, 0, 1);
-        _c.setRGB((0.86 - 0.3 * e * e) * band, (0.84 - 0.12 * e - 0.25 * e * e) * band, (0.78 - 0.28 * e + 0.25 * e * e) * band);
+        _c.setRGB((0.88 - 0.1 * e) * band, (0.86 - 0.17 * e) * band, (0.82 - 0.22 * e + 0.12 * e * e) * band);
       } else if (isWire(S.proc)) {
         // arame: cordão cinza-azulado, mais escuro e azulado quando superaquecido
         const e = clamp((g.rE - 1) / 1.2, 0, 1);
@@ -2124,26 +2159,23 @@ function updateVisuals(dt) {
         const k = S.slagRemoved ? (g.x > chipX() ? 1 : 0) : 1; setInst(slagIM, b, x, fy, fz, 1.45 * MM * k, (fb + 0.35 * MM) * 1.15 * k, fa * 1.06 * k, 0, -0.2);
         // escória vítrea marrom-acinzentada, com variação de tom ao longo do cordão
         const v = 0.85 + 0.15 * Math.sin(b * 1.7) * Math.sin(b * 0.37);
-        if (S.proc === 'mig') _c.setRGB(0.2 * v, 0.2 * v, 0.2 * v); else _c.setRGB(0.36 * v, 0.29 * v, 0.22 * v); slagIM.setColorAt(b, _c);
+        if (S.proc === 'mig') _c.setRGB(0.04 * v, 0.034 * v, 0.028 * v); else _c.setRGB(0.065 * v, 0.048 * v, 0.036 * v); slagIM.setColorAt(b, _c);
       }
       else slagIM.setMatrixAt(b, ZERO);
     }
     // incandescência
-    const Tb = bins.T[b];
+    const Tb = Math.max(bins.T[b], !S.armed && S.hot > 0.3 && !g.burn ? 0.17 * S.hot : 0);
     if (Tb > 0.05) { setInst(glowIM, b, x, fy, fz, 1.55 * MM, fb * 1.08, fa * 1.04, 0, -0.32); glowIM.setColorAt(b, hotRamp(Tb)); }
     else glowIM.setMatrixAt(b, ZERO);
     // cor de revenido na zona afetada
-    if (fe) { const dc = (fe.leg + 1.6) / 2 * MM; setInst(haloIM, b, x, 0.707 * dc + 0.0008, 0.707 * dc, 1.4 * MM, 1, dc, -Math.PI / 4); }
-    else if (ve && ve.top < 0) haloIM.setMatrixAt(b, ZERO); // dentro do chanfro: a cor de revenido fica nas faces (camadas prontas)
-    else setInst(haloIM, b, x, 0.0008, z, 1.4 * MM, 1, w / 2 * (S.proc === 'tig' ? 2.3 : 1.7));
-    if (S.proc === 'tig') {
-      if (g.gq < 0.65) _c.setRGB(0.18, 0.18, 0.18);
-      else if (g.rE < 1.15) _c.setRGB(0.86, 0.68, 0.34);
-      else if (g.rE < 1.7) _c.setRGB(0.62, 0.36, 0.46);
-      else _c.setRGB(0.26, 0.36, 0.72);
-    } else if (isWire(S.proc)) { if (g.rE < 1.2) _c.setRGB(0.42, 0.34, 0.24); else _c.setRGB(0.22, 0.26, 0.4); }
-    else _c.setRGB(0.26, 0.24, 0.22);
-    haloIM.setColorAt(b, _c);
+    // faixas de revenido (palha → dourado → púrpura → azul) dos dois lados do cordão; no filete, em cada chapa
+    const hk0 = (S.proc === 'tig' ? 1.35 : S.proc === 'mma' ? 0.95 : 1.1) * (0.85 + 0.3 * clamp((g.rE - 0.8) / 1.2, 0, 1));
+    const hwT = fe ? fe.leg + 0.6 : w / MM; HALO.w = HALO.b === b - 1 && HALO.w > 0 ? HALO.w + (hwT - HALO.w) * 0.12 : hwT; HALO.k = HALO.b === b - 1 ? HALO.k + (hk0 - HALO.k) * 0.12 : hk0; HALO.b = b; const hk = HALO.k * HALO.w / hwT; // faixa suave (sem degraus de um segmento para outro)
+    if (fe) { const Hh = (fe.leg + 0.6) / 0.38 * hk * MM, o = 0.0009 * 0.7071; setInst(haloIM, b, x, o, -o, 1.0 * MM, 1, 2 * Hh, -Math.PI / 4); setInst(halo2IM, b, x, o, o, 1.0 * MM, 1, 2 * Hh, Math.PI / 4); }
+    else { halo2IM.setMatrixAt(b, ZERO); if (ve && ve.top < 0) haloIM.setMatrixAt(b, ZERO); /* dentro do chanfro: a cor de revenido fica nas faces (camadas prontas) */ else setInst(haloIM, b, x, 0.0008, z, 1.0 * MM, 1, w / 0.38 * hk); }
+    if (S.proc === 'tig') { if (g.gq < 0.65) _c.setRGB(0.22, 0.21, 0.2); else { const e = clamp((g.rE - 0.7) / 1.2, 0, 1); _c.setRGB(0.72 + 0.28 * e, 0.72 + 0.28 * e, 0.72 + 0.28 * e); } }
+    else if (isWire(S.proc)) _c.setRGB(0.6, 0.55, 0.5); else _c.setRGB(0.48, 0.43, 0.38);
+    haloIM.setColorAt(b, _c); if (fe) halo2IM.setColorAt(b, _c);
     // mordedura: sulcos escuros junto às bordas
     if (fe && !g.burn && (g.fg.ucF > 0.35 || g.fg.ucW > 0.35)) {
       const dF = (g.fg.legF + 0.35) * 0.707 * MM, dW = (g.fg.legW + 0.35) * 0.707 * MM;
@@ -2170,7 +2202,9 @@ function updateVisuals(dt) {
   }
   siIM.instanceMatrix.needsUpdate = true;
   // desenha só as instâncias em uso: as ocultas (escala zero) ainda custavam ~165 mil triângulos por quadro
-  beadIM.count = haloIM.count = holeIM.count = lastB + 1; ucIM.count = (lastB + 1) * 2;
+  if (!S.armed && S.hot > 0.3) lastHot = Math.max(lastHot, lastB);
+  beadIM.count = haloIM.count = holeIM.count = lastB + 1; ucIM.count = (lastB + 1) * 2; halo2IM.count = p.fil ? lastB + 1 : 0;
+  beadIM.geometry.attributes.aRip.needsUpdate = true;
   slagIM.count = hasSlag(S.proc) ? lastB + 1 : 0; glowIM.count = lastHot + 1;
   poreIM.count = Math.min(MAXP, S.pores.length); spatIM.count = Math.min(300, S.spatterList.length); siIM.count = Math.min(90, S.islands.length);
   if (S.slagRemoved && S.slagAnim > 0) S.slagAnim = Math.max(0, S.slagAnim - dt * 0.55);
@@ -2184,8 +2218,8 @@ function updateVisuals(dt) {
       const th = 0.35 + tap * 0.5; chipper.position.set(cxm * MM + 0.7 * Math.cos(th), yy + 0.7 * Math.sin(th) + 0.005, 0.02); chipper.rotation.set(0.25, 0, th);
     }
   }
-  [beadIM, glowIM, haloIM, slagIM, poreIM, spatIM, holeIM, ucIM].forEach(m => m.instanceMatrix.needsUpdate = true);
-  [beadIM, glowIM, haloIM, slagIM].forEach(m => { if (m.instanceColor) m.instanceColor.needsUpdate = true; });
+  [beadIM, glowIM, haloIM, halo2IM, slagIM, poreIM, spatIM, holeIM, ucIM].forEach(m => m.instanceMatrix.needsUpdate = true);
+  [beadIM, glowIM, haloIM, halo2IM, slagIM].forEach(m => { if (m.instanceColor) m.instanceColor.needsUpdate = true; });
 
   holeFX(dt);
   if (underFill && underFill.intensity > 0) underFill.position.copy(camera.position);
@@ -2195,7 +2229,7 @@ function updateVisuals(dt) {
   const wf = S.arcOn ? wv.fwd * Math.max(0, Math.sin(ph)) : 0;
   const gapmm = isWire(S.proc) ? Math.max(0.3, S.arc - P().recess) : Math.max(0, S.arc);
   const y0 = workY0(), tx = (S.x + wf) * MM, tz = (S.lat + wl) * MM, ty = y0 + gapmm * MM;
-  Object.entries(tools).forEach(([k, t]) => t.group.visible = k === S.proc);
+  Object.entries(tools).forEach(([k, t]) => t.group.visible = k === S.proc && !window.__hideTools); // __hideTools: só para capturas
   pivot.position.set(tx, ty, tz);
   pivot.rotation.set(p.fil ? (S.work - 45) * DEG : S.proc === 'oxi' ? (S.work - 90) * DEG : 0, 0, S.ang * Math.PI / 180);
   pivot.visible = S.armed || S.done || !S.started;
@@ -2237,17 +2271,21 @@ let HU = null;
 const kerfTex = () => { const t = new T.DataTexture(new Uint8Array(NB * 4), NB, 1, T.RGBAFormat); t.magFilter = t.minFilter = T.LinearFilter; t.generateMipmaps = false; t.needsUpdate = true; return t; };
 // uKerf: textura NB×1 com a sangria do oxicorte (R corte, G lateral, B largura, A calor) que recorta a chapa no shader
 const holeUni = () => HU || (HU = { uHoles: { value: [new T.Vector4(0, 0, 0, 0), new T.Vector4(0, 0, 0, 0), new T.Vector4(0, 0, 0, 0)] }, uMelt: { value: new T.Vector4(0, 0, 0, 0) }, uInvJ: { value: new T.Matrix4() },
-  uKerf: { value: kerfTex() }, uKerfOn: { value: 0 }, uKX: { value: new T.Vector4(X0, NB, MM, L) }, uKt: { value: 12 } });
+  uKerf: { value: kerfTex() }, uKerfOn: { value: 0 }, uKX: { value: new T.Vector4(X0, NB, MM, L) }, uKt: { value: 12 },
+  uPrep: { value: new T.Vector4(0, 0, 0, 0) }, uPrepT: { value: (() => { const t = new T.DataTexture(new Uint8Array(NB * PNZ * 4), NB, PNZ, T.RGBAFormat); t.magFilter = t.minFilter = T.LinearFilter; t.generateMipmaps = false; t.needsUpdate = true; PREP.tex = t; return t; })() } });
 function patchHoleShader(m) {
   const u = holeUni();
   m.onBeforeCompile = sh => {
-    sh.uniforms.uHoles = u.uHoles; sh.uniforms.uMelt = u.uMelt; sh.uniforms.uInvJ = u.uInvJ; sh.uniforms.uKerf = u.uKerf; sh.uniforms.uKerfOn = u.uKerfOn; sh.uniforms.uKX = u.uKX; sh.uniforms.uKt = u.uKt;
+    sh.uniforms.uHoles = u.uHoles; sh.uniforms.uMelt = u.uMelt; sh.uniforms.uInvJ = u.uInvJ; sh.uniforms.uKerf = u.uKerf; sh.uniforms.uKerfOn = u.uKerfOn; sh.uniforms.uKX = u.uKX; sh.uniforms.uKt = u.uKt; sh.uniforms.uPrep = u.uPrep; sh.uniforms.uPrepT = u.uPrepT;
     sh.vertexShader = sh.vertexShader.replace('void main() {', 'uniform vec4 uMelt; uniform mat4 uInvJ; varying vec3 vJp;\nvoid main() {')
       .replace('#include <begin_vertex>', `#include <begin_vertex>
       vJp = (uInvJ * (modelMatrix * vec4(transformed, 1.0))).xyz;
       vec2 hdv_ = vJp.xz - uMelt.xz;
       transformed.y -= uMelt.w * exp(-dot(hdv_, hdv_) / 0.012) * step(vJp.y, 0.02);`);
-    sh.fragmentShader = sh.fragmentShader.replace('void main() {', 'uniform vec4 uHoles[3]; uniform sampler2D uKerf; uniform float uKerfOn; uniform vec4 uKX; uniform float uKt; varying vec3 vJp;\nvoid main() {')
+    sh.fragmentShader = sh.fragmentShader.replace('void main() {', `uniform vec4 uHoles[3]; uniform sampler2D uKerf; uniform float uKerfOn; uniform vec4 uKX; uniform float uKt; varying vec3 vJp; uniform vec4 uPrep; uniform sampler2D uPrepT;
+      float phh(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+      float pvn(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(phh(i), phh(i + vec2(1.0, 0.0)), f.x), mix(phh(i + vec2(0.0, 1.0)), phh(i + vec2(1.0, 1.0)), f.x), f.y); }
+      void main() {`)
       .replace('#include <clipping_planes_fragment>', `#include <clipping_planes_fragment>
       if (vJp.y < 0.012) { for (int i = 0; i < 3; i++) { if (uHoles[i].w > 0.0 && distance(vJp.xz, uHoles[i].xz) < uHoles[i].w) discard; } }
       float kxm = vJp.x / uKX.z, kzm = vJp.z / uKX.z, kdz = 99.0, kht = 0.0, kcut = 0.0;
@@ -2262,13 +2300,36 @@ function patchHoleShader(m) {
         if (vJp.y > -0.001 && abs(kzm) < 0.32 && kxm > -0.5 && kxm < uKX.w + 0.5) diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.93, 0.91, 0.85), abs(mod(kxm, 10.0) - 5.0) > 4.55 ? 0.2 : 0.85);
         if (kcut > 0.02) diffuseColor.rgb *= mix(1.0, 0.42, exp(-kdz * kdz / 4.0));
       }`)
+      .replace('#include <color_fragment>', `#include <color_fragment>
+      float pcl_ = 1.0, pin_ = 0.0, sc_ = 0.5;
+      if (uPrep.x > 0.5) { // carepa/óleo na face; onde a esmerilhadeira passou, metal brilhante com riscos do disco
+        bool web_ = uPrep.y > 0.5 && vJp.y > 0.003 && vJp.z > -0.003;
+        bool top_ = uPrep.y > 0.5 ? (abs(vJp.y) < 0.003 && vJp.z > 0.0) : (vJp.y > -0.0015);
+        if (web_ || top_) {
+          pin_ = 1.0;
+          float sm_ = web_ ? -vJp.y / uKX.z : vJp.z / uKX.z, xm_ = vJp.x / uKX.z;
+          float c0_ = texture2D(uPrepT, vec2((xm_ - uKX.x) / uKX.y, (sm_ + 24.0) / 48.0)).r;
+          float n1_ = pvn(vec2(xm_, sm_) * 0.35), n2_ = pvn(vec2(xm_, sm_) * 1.7);
+          vec3 dirty_ = uPrep.z > 0.5 ? mix(diffuseColor.rgb, vec3(0.47, 0.43, 0.37), 0.45 + 0.2 * n1_) : mix(vec3(0.028, 0.032, 0.04), vec3(0.075, 0.075, 0.08), n2_) * (0.75 + 0.5 * n1_);
+          if (uPrep.z < 0.5) dirty_ = mix(dirty_, vec3(0.13, 0.05, 0.018), smoothstep(0.68, 0.9, pvn(vec2(xm_, sm_) * 0.22 + 7.0)) * 0.7);
+          vec2 aq_ = vec2(mod(xm_, 34.0) - 17.0, sm_ - (sm_ >= 0.0 ? 1.0 : -1.0) * 44.0); float ad_ = length(aq_); // riscos em arco do disco
+          sc_ = 0.5 * pvn(vec2(ad_ * 2.6, floor(xm_ / 34.0) * 7.0 + atan(aq_.x, aq_.y) * 3.0)) + 0.3 * pvn(vec2(ad_ * 7.5, xm_ * 0.35)) + 0.2 * pvn(vec2(xm_, sm_) * 4.0);
+          vec3 clean_ = uPrep.z > 0.5 ? diffuseColor.rgb * 1.08 : vec3(0.30, 0.31, 0.33) * (0.55 + 0.8 * sc_);
+          pcl_ = smoothstep(0.3, 0.75, c0_ + (n2_ - 0.5) * 0.25);
+          diffuseColor.rgb = mix(dirty_, clean_, pcl_);
+        }
+      }`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
+      if (pin_ > 0.5) roughnessFactor = mix(0.8, uPrep.z > 0.5 ? roughnessFactor * 0.82 : 0.5 - 0.22 * sc_, pcl_);`)
+      .replace('#include <metalnessmap_fragment>', `#include <metalnessmap_fragment>
+      if (pin_ > 0.5) metalnessFactor = mix(0.18, uPrep.z > 0.5 ? metalnessFactor : 0.72, pcl_);`)
       .replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
       if (uKerfOn > 0.5 && kht > 0.0) {
         float kg = kht * exp(-kdz * kdz / (0.8 + 3.5 * kht * kht));
         totalEmissiveRadiance += vec3(smoothstep(0.0, 0.35, kg) * 0.9, smoothstep(0.3, 0.95, kg) * 0.55, smoothstep(0.75, 1.0, kg) * 0.3) * 2.0;
       }`);
   };
-  m.customProgramCacheKey = () => 'plateHole2';
+  m.customProgramCacheKey = () => 'plateHole3';
 }
 let holeG = null, meltDisc = null;
 function buildHoleFX() {
@@ -2300,7 +2361,7 @@ function holeFX(dt) {
   if (!holeG) return;
   const u = holeUni(), p = P(), tU = (p.fil ? Math.max(p.t, 4) : p.t) * MM;
   const active = S.holes.length > 0 || S.melt > 0;
-  if (active) { J.updateWorldMatrix(true, false); u.uInvJ.value.copy(J.matrixWorld).invert(); }
+  J.updateWorldMatrix(true, false); u.uInvJ.value.copy(J.matrixWorld).invert(); // sempre: a carepa e os furos seguem a peça (posicionador, tenaz)
   // derretimento: afunda e brilha antes do furo
   if (S.melt > 0 && S.arcOn) {
     const mz = p.fil ? 0.12 : S.lat * MM, k = S.melt, pulse = 0.85 + 0.15 * Math.sin(performance.now() * 0.02);
@@ -2439,6 +2500,7 @@ function updateFlare(f, color) {
   st.style.width = size * 2.2 + 'px'; st.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`; st.style.opacity = 0.7 * f;
 }
 function updateCamera(dt) {
+  viewFollow();
   if (camGoal) {
     const k = 1 - Math.exp(-dt * (followMode ? 3 : 4));
     camera.position.lerp(camGoal.pos, k); controls.target.lerp(camGoal.target, k);
@@ -2446,7 +2508,433 @@ function updateCamera(dt) {
   }
   camera.up.set(0, 1, 0);
   controls.update();
+  torchGhost();
 }
+// ---------- visão durante o passe: Frente (de cima, à frente da tocha, olhando para dentro da junta), Lateral (vista fixa) e Livre ----------
+const VIEWS = ['frente', 'lateral', 'livre'], VIEWN = { frente: 'Frente', lateral: 'Lateral', livre: 'Livre' };
+S.view = VIEWS.includes(store.view) ? store.view : 'frente';
+function frontCamGoal() {
+  const p = P(), k = Math.pow(Math.max(1, 1.25 / camera.aspect), 0.45);
+  const xs = PREP.on ? PREP.x : S.x;
+  if (PREP.on) { // preparação: vista mais aberta, de frente e por cima, com a esmerilhadeira atrás do ponto de contato
+    const pf = p.fil ? [0.9, 6.6, 0.6] : [0.6, 5.8, 4.4], xT = clamp(0.3 * xs + 0.35 * L, 0, L) * MM;
+    const tgt = FJ.localToWorld(V3(xT, p.fil ? 0.25 : 0, p.fil ? 0 : -0.3)), pos = FJ.localToWorld(V3(xT + pf[0] * k, pf[1] * k, pf[2] * k)); // à frente do ponto de contato: a esmerilhadeira fica do lado direito, sem cobrir a área
+    pos.y = Math.max(pos.y, BENCH_Y + 0.6); return { target: tgt, pos };
+  }
+  // a câmera acompanha só metade do avanço: o ponto sob o dedo continua sobre a tocha (sem a vista "fugir" do arraste)
+  const xT = clamp(0.5 * xs + 0.25 * L, 0, L) * MM, y0 = PREP.on ? 0 : workY0();
+  const off = p.fil ? [2.1, 2.5, 0.25] : S.pos === '2G' ? [1.3, 2.9, -0.7] : vOn() ? [2.0, 2.6, 0.8] : [2.2, 2.4, 1.0]; // 2G: um pouco acima, olhando o bisel de cima
+  const tgt = FJ.localToWorld(V3(xT, y0, 0));
+  const pos = FJ.localToWorld(V3(xT + off[0] * k, y0 + off[1] * k, off[2] * k));
+  pos.y = Math.max(pos.y, BENCH_Y + 0.6);
+  return { target: tgt, pos };
+}
+const CTRL0 = {};
+function applyViewControls() {
+  if (!controls) return;
+  if (!CTRL0.mb) { CTRL0.mb = Object.assign({}, controls.mouseButtons); CTRL0.tc = Object.assign({}, controls.touches); }
+  const busy = S.armed || PREP.on, free = busy && S.view === 'livre';
+  controls.enabled = !busy || free;
+  controls.enableZoom = !busy; // durante o passe a rolagem do mouse regula o arco
+  controls.mouseButtons.LEFT = free ? -1 : CTRL0.mb.LEFT; controls.mouseButtons.RIGHT = free ? T.MOUSE.ROTATE : CTRL0.mb.RIGHT;
+  controls.touches.ONE = free ? -1 : CTRL0.tc.ONE; controls.touches.TWO = free ? T.TOUCH.DOLLY_ROTATE : CTRL0.tc.TWO;
+}
+function setView(v, quiet) {
+  S.view = VIEWS.includes(v) ? v : 'frente'; store.view = S.view; saveStore();
+  const b = $('bView'); if (b) { b.textContent = VIEWN[S.view]; b.setAttribute('aria-label', 'Visão da câmera: ' + VIEWN[S.view] + ' (tecla V muda)'); }
+  if (!ok3d || !(S.armed || PREP.on)) return;
+  applyViewControls();
+  if (S.view === 'lateral') weldCam(); else if (S.view === 'livre') { camGoal = null; followMode = false; }
+  if (!quiet) toast('Visão: ' + VIEWN[S.view] + (S.view === 'frente' ? ' · de cima, à frente da tocha' : S.view === 'livre' ? (isTouch ? ' · gire com dois dedos' : ' · gire com o botão direito') : ' · junta inteira'), 1800);
+}
+function cycleView() { setView(VIEWS[(VIEWS.indexOf(S.view) + 1) % VIEWS.length]); }
+function viewFollow() {
+  if (!(S.armed || PREP.on) || S.proc === 'oxi' || S.view !== 'frente') return;
+  camGoal = frontCamGoal(); followMode = true;
+}
+// tocha translúcida quando ela fica entre a câmera e a poça
+let ghostOn = false; const _gP = [];
+function torchGhost() {
+  const t = tools[S.proc]; if (!t || !t.mats) return;
+  let want = false;
+  if (S.armed && S.view !== 'lateral' && S.proc !== 'oxi') {
+    const pw = FJ.localToWorld(V3(S.x * MM, workY0(), S.lat * MM)), dP = camera.position.distanceTo(pw), pn = pw.clone().project(camera);
+    const th = Math.tan(camera.fov * DEG / 2);
+    for (const h of [0.3, 0.6, 1.0, 1.5, 2.2]) {
+      const q = pivot.localToWorld(V3(0, h, 0)), dq = camera.position.distanceTo(q); if (dq >= dP) continue;
+      const qn = q.clone().project(camera), dx = (qn.x - pn.x) * camera.aspect, dy = qn.y - pn.y;
+      if (Math.hypot(dx, dy) < (0.42 / (dq * th)) + 0.12 / (dP * th)) { want = true; break; }
+    }
+  }
+  if (want === ghostOn && t.ghost === want) return;
+  ghostOn = want; Object.values(tools).forEach(tt => { if (!tt.mats) return; tt.ghost = tt === t ? want : false; tt.mats.forEach(m => { const g = tt.ghost; m.transparent = g || !!m.userData.tr; m.opacity = g ? 0.28 : (m.userData.op != null ? m.userData.op : 1); m.depthWrite = !g; }); });
+}
+// ---------- cordão: escamas de solidificação (ripples), pés do cordão e cores de revenido no shader ----------
+// aRip por segmento: x = fase da escama no início do segmento, y = escamas por mm, z = curvatura do "V" das escamas, w = calor (cor de revenido)
+const BEADU = { uProc: { value: 0 }, uAmp: { value: 0.3 }, uFil: { value: 0 }, uSlag: { value: 0 } };
+function patchBead(m, slag) {
+  m.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, BEADU); sh.uniforms.uIsSlag = { value: slag ? 1 : 0 };
+    sh.vertexShader = sh.vertexShader.replace('void main() {', 'attribute vec4 aRip; varying vec4 vRip; varying vec3 vIp; varying vec4 vCw; varying vec3 vAx;\nvoid main() {')
+      .replace('#include <begin_vertex>', `#include <begin_vertex>
+      vRip = aRip;
+      #ifdef USE_INSTANCING
+      vIp = (instanceMatrix * vec4(transformed, 1.0)).xyz; vCw = vec4(instanceMatrix[3].xyz, length(instanceMatrix[2].xyz));
+      #else
+      vIp = transformed; vCw = vec4(0.0, 0.0, 0.0, 1.0);
+      #endif
+      vAx = normalize((modelViewMatrix * vec4(1.0, 0.0, 0.0, 0.0)).xyz);`);
+    sh.fragmentShader = sh.fragmentShader.replace('void main() {', `uniform float uProc; uniform float uAmp; uniform float uFil; uniform float uIsSlag; varying vec4 vRip; varying vec3 vIp; varying vec4 vCw; varying vec3 vAx;
+      vec3 tintRamp(float t) { // palha → dourado → púrpura → azul
+        vec3 c = mix(vec3(0.93, 0.86, 0.66), vec3(0.86, 0.62, 0.28), smoothstep(0.0, 0.33, t));
+        c = mix(c, vec3(0.52, 0.32, 0.55), smoothstep(0.33, 0.66, t)); return mix(c, vec3(0.28, 0.42, 0.78), smoothstep(0.66, 1.0, t)); }
+      void main() {`)
+      .replace('#include <color_fragment>', `#include <color_fragment>
+      float zr_ = clamp((vIp.z - vCw.z) / max(vCw.w, 1e-5), -1.0, 1.0);
+      float dP_ = uFil > 0.5 ? (vIp.y - abs(vIp.z)) * 0.7071 : 9.0;
+      float toe_ = uFil > 0.5 ? 1.0 - clamp(dP_ / (0.3 * vCw.w), 0.0, 1.0) : smoothstep(0.72, 1.0, abs(zr_));
+      float edge_ = uFil > 0.5 ? 1.0 - clamp(dP_ / (0.9 * vCw.w), 0.0, 1.0) : smoothstep(0.25, 1.0, abs(zr_));
+      float ph_ = vRip.x + (vIp.x - vCw.x) * 30.0 * vRip.y + vRip.z * zr_ * zr_;
+      float fr_ = fract(ph_), rid_ = smoothstep(0.0, 0.22, fr_) * (1.0 - smoothstep(0.45, 1.0, fr_));
+      if (uIsSlag > 0.5) { diffuseColor.rgb *= 0.78 + 0.34 * rid_ + 0.12 * sin(ph_ * 0.37 + zr_ * 3.0); }
+      else {
+        diffuseColor.rgb *= uProc > 2.5 ? mix(0.8, 1.12, rid_) : mix(0.9, 1.06, rid_);
+        if (uProc > 2.5) { // TIG: prata no centro, filme de óxido colorido para as bordas (mais largo com mais calor)
+          float t_ = clamp((edge_ - 0.62 + 0.22 * vRip.w) / 0.38, 0.0, 1.0);
+          diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * tintRamp(t_ * (0.45 + 0.35 * vRip.w)) * 1.06, smoothstep(0.0, 0.3, t_) * (0.25 + 0.2 * vRip.w));
+        } else diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(1.05, 0.9, 0.72), edge_ * edge_ * 0.45 * (0.4 + vRip.w));
+        diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.36, 0.37, 0.39), toe_ * 0.55); // pé do cordão fundindo na chapa
+      }`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
+      roughnessFactor = clamp(roughnessFactor * mix(1.25, 0.8, rid_) + toe_ * 0.25, 0.04, 1.0);`)
+      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
+      float sl_ = cos(6.2832 * ph_) + 0.55 * cos(12.566 * ph_);
+      normal = normalize(normal - vAx * uAmp * sl_ * (1.0 - 0.75 * toe_) * (uIsSlag > 0.5 ? 0.5 : 1.0));`);
+  };
+  m.customProgramCacheKey = () => 'beadRip' + (slag ? 'S' : 'B');
+}
+// aparência do metal por processo
+function beadLook() {
+  const m = mat.beadLive, k = S.proc, auto = tigAuto();
+  BEADU.uProc.value = k === 'tig' ? (auto ? 4 : 3) : k === 'mma' ? 2 : k === 'mig' ? 1 : 0;
+  BEADU.uFil.value = P().fil ? 1 : 0;
+  BEADU.uAmp.value = k === 'tig' ? (auto ? 0.14 : 0.32) : k === 'mma' ? 0.3 : 0.24;
+  if (k === 'tig') { m.roughness = 0.2; m.metalness = 1; m.bumpScale = 0.0012; }
+  else if (k === 'mag') { m.roughness = 0.36; m.metalness = 0.9; m.bumpScale = 0.0025; }
+  else if (k === 'mig') { m.roughness = 0.36; m.metalness = 0.88; m.bumpScale = 0.003; }
+  else { m.roughness = 0.42; m.metalness = 0.85; m.bumpScale = 0.0035; }
+}
+// fase das escamas: espaçamento pelo avanço (e pelo tecimento), no TIG com vareta pelos toques da vareta
+const RIP = { ph: new Float32Array(NB), inv: new Float32Array(NB), cv: new Float32Array(NB) };
+function ripFill(p) {
+  const k = S.proc, auto = tigAuto(), wv = WEAVE[S.weave] || { f: 0 }, d = S.dabs || [];
+  let acc = 0, j = 0;
+  for (let b = 0; b < NB; b++) {
+    const dtb = bins.dt[b], v = dtb > 1e-4 ? clamp(1 / dtb, 0.4, 12) : p.v0, wvb = dtb > 1e-4 ? bins.wv[b] / dtb : 0, xb = b + X0;
+    let s, cv;
+    if (k === 'tig' && !auto && d.length > 1) {
+      while (j < d.length - 2 && d[j + 1] <= xb) j++;
+      const gap = Math.max(0.8, d[j + 1] - d[j]); s = gap; RIP.ph[b] = j + (xb - d[j]) / gap; RIP.inv[b] = 1 / gap; RIP.cv[b] = 0.42; continue;
+    }
+    if (k === 'tig') { s = auto ? clamp(0.4 + 0.15 * v, 0.45, 1.1) : clamp(0.7 + 0.35 * v, 1, 2.6); cv = 0.38; }
+    else if (k === 'mma') { s = clamp(0.8 + 0.25 * v, 0.9, 2.4); cv = 0.55 + 0.05 * v; }
+    else { s = clamp(0.45 + 0.22 * v, 0.7, 2.1); cv = 0.45 + 0.07 * v; }
+    if (wvb > 0.15 && wv.f > 0) { s = clamp(v / wv.f, 1, 4.5); cv = 0.85; }
+    RIP.ph[b] = acc; RIP.inv[b] = 1 / s; RIP.cv[b] = Math.min(1.2, cv); acc += 1 / s;
+  }
+}
+// faixa de revenido ao lado do cordão: palha, dourado, púrpura e azul (textura simétrica; o pé do cordão fica a 38% da meia-largura)
+function tintStripTex() {
+  return cvTex(4, 256, (x, w, h) => {
+    x.clearRect(0, 0, w, h);
+    const g = x.createLinearGradient(0, 0, 0, h), st = [[0, 'rgba(200,180,130,0)'], [0.08, 'rgba(205,182,128,.18)'], [0.16, 'rgba(80,100,150,.32)'], [0.24, 'rgba(105,76,128,.45)'], [0.31, 'rgba(150,100,56,.55)'], [0.37, 'rgba(90,64,44,.7)'], [0.42, 'rgba(70,56,46,.4)'], [0.5, 'rgba(70,56,46,.2)']];
+    st.forEach(([o, c]) => g.addColorStop(o, c)); st.slice().reverse().forEach(([o, c]) => { if (o < 0.5) g.addColorStop(1 - o, c); });
+    x.fillStyle = g; x.fillRect(0, 0, w, h);
+  });
+}
+// ============ preparação da chapa: esmerilhadeira remove carepa, ferrugem e óleo da superfície (não remove material) ============
+const PNZ = 32, PS0 = 24; // máscara de limpeza: NB segmentos ao longo da junta × 32 faixas de 1,5 mm (−24 a +24 mm da junta)
+const PREP = { on: false, x: 20, s: 6, tx: 20, ts: 6, down: false, face: false, mask: new Uint8Array(NB * PNZ), col: new Float32Array(NB), cov: 0, key: '', tex: null, grinder: null, disc: null, spin: 0, dirty: true, sparkAcc: 0, tCov: 0, used: false };
+S.scaleOn = store.scale !== false;
+const prepEnabled = () => S.scaleOn && S.proc !== 'oxi';
+const prepApplies = () => prepEnabled() && (!vOn() || passType() === 'acab');
+function prepBands() { // faixas (mm) que precisam ficar limpas, de cada lado da junta
+  const p = P();
+  if (p.fil) return [[0.5, 13], [-13, -0.5]]; // flange (lado do cordão) e face da alma
+  const s0 = p.vj ? p.vj.topW / 2 : gapOf() / 2;
+  return [[s0, s0 + 13], [-s0 - 13, -s0]];
+}
+const pzOf = s => Math.floor((s + PS0) / (2 * PS0) * PNZ);
+const psOf = k => -PS0 + (k + 0.5) * (2 * PS0) / PNZ;
+function prepRecalc() {
+  const bands = prepBands(); let n = 0, c = 0;
+  for (let b = 0; b < NB; b++) {
+    let nb = 0, cb = 0;
+    for (let k = 0; k < PNZ; k++) { const s = psOf(k); if (!bands.some(([a, z]) => s >= a - 0.75 && s <= z + 0.75)) continue; nb++; if (PREP.mask[b * PNZ + k] >= 190) cb++; }
+    PREP.col[b] = nb ? cb / nb : 1;
+    const x = b + X0; if (x >= -4 && x <= L + 4) { n += nb; c += cb; }
+  }
+  PREP.cov = n ? c / n : 1; PREP.dirty = false;
+}
+function prepCleanAt(x) { if (!prepEnabled()) return 1; if (PREP.dirty) prepRecalc(); const b = clamp(binOf(x), 0, NB - 1); return PREP.col[b]; }
+function prepTexUpdate() {
+  if (!PREP.tex) return; const d = PREP.tex.image.data;
+  for (let b = 0; b < NB; b++) for (let k = 0; k < PNZ; k++) { const v = PREP.mask[b * PNZ + k], i = (k * NB + b) * 4; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; }
+  PREP.tex.needsUpdate = true;
+}
+function prepReset() { PREP.mask.fill(0); PREP.dirty = true; PREP.used = false; prepTexUpdate(); prepRecalc(); prepUI(); }
+function prepAll(v) { // atalho de teste / Arduino: limpa (1) ou suja (0) toda a faixa
+  const bands = prepBands();
+  for (let b = 0; b < NB; b++) for (let k = 0; k < PNZ; k++) { const s = psOf(k); if (bands.some(([a, z]) => s >= a - 1.5 && s <= z + 1.5)) PREP.mask[b * PNZ + k] = v ? 255 : 0; }
+  PREP.dirty = true; prepTexUpdate(); prepRecalc(); prepUI();
+}
+function prepUniforms() {
+  const u = HU; if (!u || !u.uPrep) return;
+  u.uPrep.value.set(prepEnabled() ? 1 : 0, P().fil ? 1 : 0, S.proc === 'tig' ? 1 : 0, 0);
+}
+function prepUI() {
+  const r = $('prepRow'); if (!r) return;
+  r.hidden = S.proc === 'oxi' || !ok3d; // a escolha suja/já limpa fica sempre à vista (menos no oxicorte)
+  const pc = Math.round(PREP.cov * 100);
+  $('prepPct').textContent = PREP.cov >= 0.9 ? `Junta esmerilhada · ${pc}%` : pc > 0 ? `Esmerilhado ${pc}% · falta limpar` : 'Chapa com carepa e óleo';
+  $('prepPct').className = 'prepPct ' + (PREP.cov >= 0.9 ? 'ok' : 'bad');
+  $('btnPrep').textContent = PREP.on ? 'Concluir preparação' : PREP.cov >= 0.9 ? 'Esmerilhar de novo' : 'Preparar chapa';
+  $('btnPrep').hidden = !S.scaleOn; $('prepPct').hidden = !S.scaleOn;
+  document.querySelectorAll('#prepChoice button').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.v === 'suja') === !!S.scaleOn)));
+  const ck = $('chkScale'); if (ck) ck.checked = S.scaleOn;
+  prepUniforms();
+}
+// pinta a limpeza com o disco (raio ~7 mm de contato do disco flap)
+function prepPaint(xm, sm, dt) {
+  const R = 7, fil = P().fil, side = Math.sign(sm) || 1;
+  for (let b = Math.max(0, binOf(xm - R)); b <= Math.min(NB - 1, binOf(xm + R)); b++) {
+    const dx = b + X0 + 0.5 - xm;
+    for (let k = Math.max(0, pzOf(sm - R)); k <= Math.min(PNZ - 1, pzOf(sm + R)); k++) {
+      const s = psOf(k); if (fil && Math.sign(s) !== side) continue;
+      const d = Math.hypot(dx, s - sm); if (d > R) continue;
+      const i = b * PNZ + k; PREP.mask[i] = Math.min(255, PREP.mask[i] + Math.round(dt * 900 * (1 - d / R) + 0.5));
+    }
+  }
+  PREP.dirty = true; PREP.used = true;
+}
+// ---------- esmerilhadeira angular 4½" (modelo 3D) ----------
+function discTex() {
+  return cvTex(256, 256, (x, w, h) => {
+    x.fillStyle = '#5a4a3a'; x.beginPath(); x.arc(128, 128, 127, 0, Math.PI * 2); x.fill();
+    for (let i = 0; i < 40; i++) { const a = i / 40 * Math.PI * 2; x.fillStyle = i % 2 ? '#7a6248' : '#4c3d2f'; x.beginPath(); x.moveTo(128, 128); x.arc(128, 128, 126, a, a + Math.PI * 2 / 40 * 1.3); x.closePath(); x.fill(); }
+    speck(x, w, h, 1400, () => `rgba(${Math.random() < 0.5 ? '20,16,12' : '200,180,150'},${rnd(0.1, 0.35)})`, 1, 2);
+    x.fillStyle = '#1d4f8a'; x.beginPath(); x.arc(128, 128, 46, 0, Math.PI * 2); x.fill();
+    x.fillStyle = '#e8e2d4'; x.font = '700 18px "IBM Plex Mono", monospace'; x.textAlign = 'center'; x.fillText('FLAP', 128, 122); x.font = '500 13px "IBM Plex Mono", monospace'; x.fillText('G80 · 115', 128, 140);
+    x.fillStyle = '#9aa0a6'; x.beginPath(); x.arc(128, 128, 12, 0, Math.PI * 2); x.fill();
+  });
+}
+function buildGrinder() {
+  const g = new T.Group(), body = new T.MeshStandardMaterial({ color: 0x1f5a6a, metalness: 0.15, roughness: 0.45 }), grip = mat.rubber, alu = new T.MeshStandardMaterial({ color: 0x9aa0a6, metalness: 0.85, roughness: 0.38 });
+  const R = 1.92;
+  const disc = new T.Mesh(new T.CylinderGeometry(R, R, 0.16, 40), [new T.MeshStandardMaterial({ color: 0x4a3c30, roughness: 0.9 }), new T.MeshStandardMaterial({ map: discTex(), roughness: 0.85 }), new T.MeshStandardMaterial({ map: discTex(), roughness: 0.85 })]); g.add(disc);
+  const nut = cyl(0.3, 0.3, 0.08, 0.2, alu, 16); g.add(nut);
+  const spindle = cyl(0.12, 0.12, 0.1, 0.5, mat.steel, 12); g.add(spindle);
+  const head = new T.Mesh(new T.BoxGeometry(1.25, 0.75, 1.35), alu); head.position.set(0, 0.8, -0.2); g.add(head);
+  const guard = new T.Mesh(new T.CylinderGeometry(R + 0.12, R + 0.12, 0.42, 40, 1, true, Math.PI / 2, Math.PI), new T.MeshStandardMaterial({ color: 0x8c9096, metalness: 0.8, roughness: 0.4, side: T.DoubleSide })); guard.position.y = 0.18; g.add(guard);
+  const gtop = new T.Mesh(new T.CircleGeometry(R + 0.12, 40, 0, Math.PI), guard.material); gtop.rotation.x = -Math.PI / 2; gtop.position.y = 0.39; g.add(gtop);
+  const hous = new T.Mesh(new T.CylinderGeometry(0.72, 0.62, 6.2, 24), body); hous.rotation.x = Math.PI / 2; hous.position.set(0, 0.85, -3.8); g.add(hous);
+  const grp = new T.Mesh(new T.CylinderGeometry(0.66, 0.66, 2.2, 24), grip); grp.rotation.x = Math.PI / 2; grp.position.set(0, 0.85, -5.2); g.add(grp);
+  const sw = new T.Mesh(new T.BoxGeometry(0.34, 0.22, 1.6), new T.MeshStandardMaterial({ color: 0xc23b2a, roughness: 0.5 })); sw.position.set(0, 1.55, -3.6); g.add(sw);
+  const cord = tube([V3(0, 0.85, -6.9), V3(0, 0.6, -8.5), V3(0.8, 0.2, -10.5), V3(2.4, 0, -12)], 0.16, mat.rubber, 24); g.add(cord);
+  const hand = new T.Mesh(new T.CylinderGeometry(0.28, 0.32, 2.6, 16), grip); hand.rotation.z = Math.PI / 2; hand.position.set(-1.9, 0.85, -0.3); g.add(hand);
+  g.traverse(o => { if (o.isMesh) o.castShadow = true; });
+  g.scale.setScalar(0.68); g.userData = { disc, R }; // disco de 115 mm de aparência menor para não cobrir a chapa
+  return g;
+}
+const GR_REST = () => ({ p: V3(-4.2, BENCH_Y + 0.12, 8.2), q: new T.Quaternion().setFromEuler(new T.Euler(0, Math.PI / 2 + 0.25, 0)) });
+function grinderRest() {
+  const gr = PREP.grinder; if (!gr) return;
+  scene.add(gr); const r = GR_REST(); gr.position.copy(r.p); gr.quaternion.copy(r.q);
+}
+// pose de trabalho: disco inclinado ~18° sobre a face, borda do disco no ponto de contato
+const _gq = { a: null };
+function grinderPose() {
+  const gr = PREP.grinder, p = P(), web = p.fil && PREP.s < 0, fil = p.fil;
+  const n = web ? V3(0, 0, 1) : V3(0, 1, 0);
+  // eixo local z ao longo da junta: o disco fica atrás do ponto de contato (sem cobrir a faixa que está sendo limpa)
+  const tz = V3(1, 0, 0), tx = new T.Vector3().crossVectors(n, tz);
+  const basis = new T.Matrix4().makeBasis(tx, n, tz), q = new T.Quaternion().setFromRotationMatrix(basis);
+  const lift = PREP.down && PREP.face ? 0 : 0.18, a = 0.31 + (PREP.down ? 0 : 0.06);
+  q.multiply(new T.Quaternion().setFromEuler(new T.Euler(0, (fil && !web) || (!fil && PREP.s < 0) ? 0.5 : -0.5, 0))).multiply(new T.Quaternion().setFromEuler(new T.Euler(a, 0, 0)));
+  const C = web ? V3(PREP.x * MM, -PREP.s * MM, 0) : V3(PREP.x * MM, 0, PREP.s * MM);
+  C.addScaledVector(n, lift);
+  const rim = V3(0, 0, gr.userData.R * 0.92 * gr.scale.z).applyQuaternion(q);
+  if (gr.parent !== J) J.add(gr);
+  gr.quaternion.copy(q); gr.position.copy(C).sub(rim);
+  return { C, n, q };
+}
+function prepPointer(e) {
+  const r = canvas.getBoundingClientRect();
+  ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  const hits = ray.intersectObjects(plateG.children.filter(o => o.userData.plate), false);
+  const h = hits[0]; if (!h) { PREP.face = false; return; }
+  const l = J.worldToLocal(h.point.clone()), nl = h.face ? h.face.normal : V3(0, 1, 0), fil = P().fil;
+  if (fil && nl.z > 0.7 && l.y > 0.01) { PREP.tx = clamp(l.x / MM, -8, L + 8); PREP.ts = clamp(-l.y / MM, -18, -0.5); PREP.face = true; }
+  else if (nl.y > 0.7) { PREP.tx = clamp(l.x / MM, -8, L + 8); PREP.ts = fil ? clamp(l.z / MM, 0.5, 18) : clamp(l.z / MM, -20, 20); PREP.face = true; }
+  else PREP.face = false;
+}
+function startPrep() {
+  if (!ok3d || S.armed || PREP.on || !prepEnabled() || COOL.on) return;
+  PREP.on = true; PREP.down = PREP.pDown = false; PREP.x = PREP.tx = 10; PREP.ts = PREP.s = P().fil ? 6 : prepBands()[0][0] + 6;
+  lockMachine(true); stage.classList.add('armed'); document.body.classList.add('welding', 'prepping'); canvas.style.touchAction = 'none';
+  ['hudStatus', 'bPrepDone', 'bView', 'bSound'].forEach(id => $(id).hidden = false);
+  $('intro').hidden = true; $('evalSec').hidden = true;
+  if (stage.getBoundingClientRect().top < -4 || stage.getBoundingClientRect().bottom > window.innerHeight + 4) stage.scrollIntoView({ behavior: 'auto', block: 'start' });
+  resize(); applyViewControls(); if (S.view === 'lateral' || S.view === 'livre') weldCam();
+  if (document.activeElement) document.activeElement.blur();
+  prepUI();
+  toast(isTouch ? 'Toque e arraste o disco pela chapa, ~15 mm de cada lado da junta, até o metal brilhar.' : 'Segure o botão (ou Espaço) e arraste o disco pela chapa, ~15 mm de cada lado da junta, até o metal brilhar. Setas movem.', 4600);
+}
+function finishPrep(quiet) {
+  if (!PREP.on) return;
+  PREP.on = false; PREP.down = PREP.pDown = false; pointerId = null;
+  lockMachine(false); stage.classList.remove('armed'); document.body.classList.remove('welding', 'prepping'); canvas.style.touchAction = isTouch ? 'pan-y' : 'none';
+  ['hudStatus', 'bPrepDone', 'bView', 'bSound'].forEach(id => $(id).hidden = true);
+  applyViewControls(); grinderRest(); overviewCam(); prepRecalc(); prepTexUpdate(); prepUI();
+  if (!quiet) toast(PREP.cov >= 0.9 ? `Chapa preparada: ${Math.round(PREP.cov * 100)}% da faixa da junta no metal brilhante.` : `Só ${Math.round(PREP.cov * 100)}% da faixa ficou limpa: onde há carepa a solda pode ter poros e falta de fusão.`, 3600);
+  if (S.done && lastEval) $('evalSec').hidden = false;
+}
+function prepStep(dt) {
+  const k = 1 - Math.exp(-dt * 14), fil = P().fil;
+  if (keys.arrowright) PREP.tx = clamp(PREP.tx + 45 * dt, -8, L + 8);
+  if (keys.arrowleft) PREP.tx = clamp(PREP.tx - 45 * dt, -8, L + 8);
+  if (keys.arrowup) PREP.ts = fil ? clamp(PREP.ts - 22 * dt, -18, 18) : clamp(PREP.ts - 22 * dt, -20, 20);
+  if (keys.arrowdown) PREP.ts = fil ? clamp(PREP.ts + 22 * dt, -18, 18) : clamp(PREP.ts + 22 * dt, -20, 20);
+  if (fil && Math.abs(PREP.ts) < 0.5) PREP.ts = PREP.s >= 0 ? 0.5 : -0.5;
+  PREP.down = !!keys[' '] || PREP.pDown; if (keys[' '] && !PREP.pDown) PREP.face = true;
+  PREP.x += (PREP.tx - PREP.x) * k; PREP.s += (PREP.ts - PREP.s) * k;
+  const on = PREP.down && PREP.face;
+  const pose = grinderPose();
+  PREP.spin += dt * (PREP.down ? 1 : 0.25) * 70; PREP.grinder.userData.disc.rotation.y = -PREP.spin;
+  if (on) {
+    prepPaint(PREP.x, PREP.s, dt);
+    PREP.tCov += dt; if (PREP.tCov > 0.15) { PREP.tCov = 0; prepRecalc(); prepTexUpdate(); prepUI(); }
+    // faíscas saindo tangentes ao disco, rente à chapa
+    const f = GFX.tier === 'leve' ? 0.35 : GFX.tier === 'media' ? 0.6 : 1;
+    PREP.sparkAcc += dt * 160 * f;
+    const o = J.localToWorld(pose.C.clone()), tW = V3(1, 0, 0).applyQuaternion(pose.q).applyQuaternion(J.getWorldQuaternion(new T.Quaternion())), nW = pose.n.clone().applyQuaternion(J.getWorldQuaternion(new T.Quaternion()));
+    while (PREP.sparkAcc >= 1) {
+      PREP.sparkAcc -= 1;
+      const sp = 22 + Math.random() * 30, v = tW.clone().multiplyScalar(sp).addScaledVector(nW, 3 + Math.random() * 8).add(V3(randn() * 4, randn() * 2, randn() * 4));
+      spark1(o.x, o.y + 0.02, o.z, v.x, v.y, v.z, 0.25 + Math.random() * 0.55);
+    }
+  }
+  const pc = Math.round(PREP.cov * 100);
+  $('hStatus').textContent = (on ? 'Esmerilhando' : 'Esmerilhadeira') + ' · ' + pc + '% limpo';
+  $('hudStatus').classList.toggle('on', on);
+}
+// ============ resfriamento: a tenaz leva a peça até a cuba d'água (vapor, chiado), o brilho some e a cor de revenido fica ============
+const COOL = { on: false, t: 0, dur: 7.0, steam: [], tray: null, water: null, tongs: null, home: null, sz: 0 };
+const TRAY = { c: null, wy: 0 };
+function buildCoolFX() {
+  const g = new T.Group(); scene.add(g);
+  const galv = new T.MeshStandardMaterial({ color: 0x9aa3a8, metalness: 0.75, roughness: 0.42 });
+  const W = 7.6, D = 4.6, H = 1.7, th = 0.12, cx = 11.6, cz = -0.6;
+  box(W, th, D, galv, cx, BENCH_Y + th / 2, cz, g);
+  [[0, D / 2], [0, -D / 2]].forEach(([dx, dz]) => box(W, H, th, galv, cx + dx, BENCH_Y + H / 2, cz + dz, g));
+  [[W / 2, 0], [-W / 2, 0]].forEach(([dx, dz]) => box(th, H, D, galv, cx + dx, BENCH_Y + H / 2, cz + dz, g));
+  [-1, 1].forEach(sg => { const h = new T.Mesh(new T.TorusGeometry(0.5, 0.07, 8, 16, Math.PI), galv); h.position.set(cx + sg * (W / 2 + 0.05), BENCH_Y + H - 0.1, cz); h.rotation.y = Math.PI / 2; g.add(h); });
+  TRAY.wy = BENCH_Y + H - 0.32; TRAY.c = V3(cx, TRAY.wy, cz);
+  const wt = cvTex(256, 256, (x, w, h) => { x.fillStyle = '#2c4650'; x.fillRect(0, 0, w, h); blotch(x, w, h, 60, 10, 40, () => `rgba(${Math.random() < 0.5 ? '90,130,140' : '20,34,40'},${rnd(0.08, 0.2)})`); });
+  COOL.water = new T.Mesh(new T.PlaneGeometry(W - th * 2, D - th * 2), new T.MeshStandardMaterial({ map: wt, color: 0xffffff, metalness: 0.2, roughness: 0.06, transparent: true, opacity: 0.86 }));
+  COOL.water.rotation.x = -Math.PI / 2; COOL.water.position.set(cx, TRAY.wy, cz); g.add(COOL.water);
+  COOL.tray = g;
+  // tenaz (pinça de ferreiro)
+  const tg = new T.Group(), steel = new T.MeshStandardMaterial({ color: 0x2c2f33, metalness: 0.7, roughness: 0.5 });
+  [1, -1].forEach(sg => {
+    const arm = new T.Group();
+    const bar = new T.Mesh(new T.BoxGeometry(7.5, 0.1, 0.16), steel); bar.position.set(3.75, 0, 0); arm.add(bar);
+    const jaw = new T.Mesh(new T.BoxGeometry(0.9, 0.12, 0.5), steel); jaw.position.set(-0.2, 0, 0); arm.add(jaw);
+    arm.position.y = sg * 0.06; arm.userData.sg = sg; tg.add(arm);
+  });
+  const piv = new T.Mesh(new T.CylinderGeometry(0.14, 0.14, 0.5, 12), steel); piv.position.set(1.3, 0, 0); tg.add(piv);
+  tg.visible = false; COOL.tongs = tg;
+  // vapor
+  for (let i = 0; i < 48; i++) {
+    const sp = new T.Sprite(new T.SpriteMaterial({ map: smokeTex, color: 0xf4f6f8, transparent: true, opacity: 0, depthWrite: false }));
+    sp.visible = false; sp.userData = { life: 0, max: 1, v: new T.Vector3(), s0: 0.5 }; scene.add(sp); COOL.steam.push(sp);
+  }
+}
+const coolOK = () => ok3d && S.done && !S.armed && !PREP.on && S.proc !== 'oxi' && (!mpOn() || MP.done);
+function coolUI() { const b = $('btnCool'); if (!b) return; b.hidden = !coolOK(); b.disabled = COOL.on; b.textContent = (S.heat || 0) > 0.05 ? 'Resfriar peça' : 'Resfriar peça (já fria)'; }
+function startCool() {
+  if (!coolOK() || COOL.on) return;
+  audioInit();
+  stage.scrollIntoView({ behavior: 'auto', block: 'start' });
+  work.updateMatrixWorld(true);
+  COOL.home = { pos: J.position.clone(), quat: J.quaternion.clone() };
+  const p0 = new T.Vector3(), q0 = new T.Quaternion(); J.getWorldPosition(p0); J.getWorldQuaternion(q0);
+  const q1 = new T.Quaternion(), half = V3(L / 2 * MM, 0, 0);
+  const above = TRAY.c.clone().add(V3(0, 3.0, 0)).sub(half), inW = above.clone(); inW.y = TRAY.wy - (P().fil ? 0.55 : 0.24);
+  Object.assign(COOL, { on: true, t: 0, p0, q0, q1, above, inW, lift: p0.clone().add(V3(0, 2.4, 0)), heat0: Math.max(0.3, S.heat || 0), steamAcc: 0, hissed: false });
+  scene.attach(J);
+  plateG.children.forEach(o => { if (o.userData.calco) o.visible = false; });
+  COOL.tongs.visible = true; J.add(COOL.tongs); COOL.tongs.position.set((L + 18) * MM + 2, -P().t * MM * 0.5, 0.2); COOL.tongs.rotation.set(0, 0, 0.12);
+  // vista: peça e cuba no quadro
+  const mid = p0.clone().lerp(TRAY.c, 0.62).add(V3(0, 0.4, 0)), k = 1.3 * Math.pow(Math.max(1, 1.5 / camera.aspect), 0.8); // mais afastada: peça e cuba inteiras no quadro
+  camGoal = { target: mid, pos: mid.clone().add(V3(-2.5 * k, 6.5 * k, 12 * k)) }; followMode = false;
+  $('bSkipCool').hidden = false; coolUI();
+  toast('Resfriando a peça na água: a tenaz leva a chapa até a cuba.', 2600);
+}
+const ease = t => t <= 0 ? 0 : t >= 1 ? 1 : t * t * (3 - 2 * t);
+function coolStep(dt) {
+  const C = COOL; C.t += dt; const t = C.t, seg = (a, b) => ease((t - a) / (b - a));
+  const P_ = new T.Vector3(), Q_ = new T.Quaternion();
+  let inWater = false;
+  if (t < 0.5) { P_.copy(C.p0); Q_.copy(C.q0); C.tongs.position.x = (L + 18) * MM + 2 * (1 - seg(0, 0.5)); }
+  else if (t < 1.4) { const e = seg(0.5, 1.4); P_.copy(C.p0).lerp(C.lift, e); Q_.copy(C.q0).slerp(C.q1, e * 0.5); }
+  else if (t < 2.5) { const e = seg(1.4, 2.5); P_.copy(C.lift).lerp(C.above, e); Q_.copy(C.q0).slerp(C.q1, 0.5 + 0.5 * e); }
+  else if (t < 3.1) { const e = seg(2.5, 3.1); P_.copy(C.above).lerp(C.inW, e); Q_.copy(C.q1); inWater = e > 0.55; }
+  else if (t < 4.6) { P_.copy(C.inW); P_.y += Math.sin((t - 3.1) * 7) * 0.025; Q_.copy(C.q1); inWater = true; }
+  else if (t < 5.2) { const e = seg(4.6, 5.2); P_.copy(C.inW).lerp(C.above, e); Q_.copy(C.q1); inWater = e < 0.3; }
+  else if (t < 6.3) { const e = seg(5.2, 6.3); P_.copy(C.above).lerp(C.lift, e); Q_.copy(C.q1).slerp(C.q0, e); }
+  else { const e = seg(6.3, 6.75); P_.copy(C.lift).lerp(C.p0, e); Q_.copy(C.q0); C.tongs.position.x = (L + 18) * MM + 2 * seg(6.75, 7.0); }
+  J.position.copy(P_); J.quaternion.copy(Q_);
+  // na água: brilho apaga, vapor e chiado proporcionais ao calor que restava
+  if (inWater) {
+    S.hot = Math.max(0, (S.hot || 0) - dt * 3); S.heat = Math.max(0, (S.heat || 0) - dt * 0.9);
+    for (let b = 0; b < NB; b++) bins.T[b] *= Math.exp(-dt * 6);
+    if (!C.hissed) { C.hissed = true; C.sz = 1; }
+  }
+  C.sz = Math.max(0, C.sz - dt * (inWater ? 0.22 : 0.9));
+  const f = GFX.tier === 'leve' ? 0.35 : GFX.tier === 'media' ? 0.6 : 1;
+  C.steamAcc += dt * (inWater ? 34 : t > 3 && t < 5.6 ? 6 : 0) * f * (0.4 + 0.6 * C.heat0);
+  while (C.steamAcc >= 1) {
+    C.steamAcc -= 1; const sp = C.steam.find(o => o.userData.life <= 0); if (!sp) break;
+    const o = J.localToWorld(V3(rnd(-0.3, L * MM + 0.3), 0.05, rnd(-1.3, 1.3))); o.y = TRAY.wy + 0.08;
+    sp.position.copy(o); sp.visible = true; Object.assign(sp.userData, { life: 1.4 + Math.random() * 1.4, s0: 0.5 + Math.random() * 0.5 }); sp.userData.max = sp.userData.life;
+    sp.userData.v.set(randn() * 0.5, 2.6 + Math.random() * 2.2, randn() * 0.5); sp.material.rotation = Math.random() * 6.28;
+  }
+  if (t >= C.dur) endCool();
+}
+function steamStep(dt) {
+  COOL.steam.forEach(sp => {
+    const u = sp.userData; if (u.life <= 0) return;
+    u.life -= dt; if (u.life <= 0) { sp.visible = false; return; }
+    const k = 1 - u.life / u.max; u.v.y *= Math.exp(-dt * 0.6);
+    sp.position.addScaledVector(u.v, dt); sp.scale.setScalar(u.s0 + k * 3.6); sp.material.rotation += dt * 0.3;
+    sp.material.opacity = Math.min(1, k * 8) * (1 - k) * 0.55;
+  });
+  if (COOL.water && !reduceMotion) COOL.water.material.map.offset.set(Math.sin(performance.now() * 0.0004) * 0.02, performance.now() * 0.00003);
+}
+function endCool(skip) {
+  if (!COOL.on) return;
+  COOL.on = false; COOL.sz = skip ? 0 : COOL.sz;
+  if (COOL.tongs.parent) COOL.tongs.parent.remove(COOL.tongs); COOL.tongs.visible = false;
+  work.attach(J); J.position.copy(COOL.home.pos); J.quaternion.copy(COOL.home.quat); work.updateMatrixWorld(true);
+  plateG.children.forEach(o => { if (o.userData.calco) o.visible = true; });
+  S.hot = 0; S.heat = 0; bins.T.fill(0);
+  $('bSkipCool').hidden = true; coolUI(); overviewCam();
+  toast(skip ? 'Resfriamento pulado.' : 'Peça fria: a cor de revenido fica. Em aço carbono comum a água não prejudica; em aços temperáveis, deixe esfriar ao ar.', 3800);
+  if (lastEval) setTimeout(() => { if (!COOL.on && !S.armed && !PREP.on) $('evalSec').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' }); }, skip ? 50 : 700);
+}
+
 
 // ============ som ============
 // Som procedural por processo, sem arquivos de áudio:
@@ -2501,6 +2989,13 @@ function audioInit() {
     const of = actx.createBiquadFilter(); of.type = 'lowpass'; of.frequency.value = 700;
     const og = actx.createGain(); og.gain.value = 0; osc.connect(of); of.connect(og); og.connect(AU.master); osc.start();
     AU.voices.buzz = { src: osc, fl: of, g: og };
+    // esmerilhadeira (motor + disco na chapa) e chiado da peça na água
+    voice('grind', loopBuf(pink), 'bandpass', 3800, 1.1);
+    voice('sizzle', loopBuf(crackle(240, 3, 0.8, 0.7)), 'highpass', 2600, 0.6);
+    const mo = actx.createOscillator(); mo.type = 'sawtooth'; mo.frequency.value = 190;
+    const mf = actx.createBiquadFilter(); mf.type = 'bandpass'; mf.frequency.value = 900; mf.Q.value = 2;
+    const mg = actx.createGain(); mg.gain.value = 0; mo.connect(mf); mf.connect(mg); mg.connect(AU.master); mo.start();
+    AU.voices.motor = { src: mo, fl: mf, g: mg };
   } catch (e) { actx = null; AU = null; }
 }
 function holeSound() {
@@ -2517,7 +3012,7 @@ function setV(name, gain, tau) { const v = AU.voices[name]; v.g.gain.setTargetAt
 function updateAudio() {
   if (!actx || !AU) return;
   const on = S.arcOn && $('chkSound').checked;
-  const tgt = { hiss: 0, fry: 0, crk: 0, pop: 0, buzz: 0, roar: 0, jet: 0 };
+  const tgt = { hiss: 0, fry: 0, crk: 0, pop: 0, buzz: 0, roar: 0, jet: 0, grind: 0, motor: 0, sizzle: 0 };
   if (S.proc === 'oxi') { if (S.armed && $('chkSound').checked) updateAudioOxi(tgt); }
   else if (on) {
     const ph = lastPh || physics(), stab = ph.stab, s = settings[S.proc], p = P();
@@ -2548,6 +3043,8 @@ function updateAudio() {
       AU.voices.hiss.fl.frequency.setTargetAtTime(2600, actx.currentTime, 0.1);
     }
   }
+  if (PREP.on && $('chkSound').checked) { const g = PREP.down && PREP.face; tgt.motor = 0.14; tgt.grind = g ? 0.6 : 0.07; AU.voices.motor.src.frequency.setTargetAtTime(g ? 160 : 192, actx.currentTime, 0.15); }
+  if (COOL.sz > 0 && $('chkSound').checked) tgt.sizzle = 0.8 * COOL.sz * (0.4 + 0.6 * (COOL.heat0 || 0.5));
   const tau = on || S.proc === 'oxi' ? 0.03 : 0.06;
   Object.keys(tgt).forEach(k => setV(k, tgt[k] * 1.1, tau));
 }
@@ -2769,37 +3266,40 @@ function vPassToast() {
 }
 function startPass() {
   if (!ok3d) return;
+  if (PREP.on) finishPrep(true); if (COOL.on) endCool(true);
   mpBegin();
   resetPass();
   S.armed = true; S.done = false; S.x = S.tx = S.proc === 'oxi' ? 0 : -6;
   controls.enabled = false; lockMachine(true);
   stage.classList.add('armed'); document.body.classList.add('welding'); canvas.style.touchAction = 'none';
-  ['hudTL', 'hudArc', 'hudBottom', 'pads', 'hudStatus', 'bSound'].forEach(id => $(id).hidden = false);
+  ['hudTL', 'hudArc', 'hudBottom', 'pads', 'hudStatus', 'bSound', 'bView'].forEach(id => $(id).hidden = false);
   hudPass();
   // no celular o botão fica abaixo da cena: traz a bancada inteira para a tela
   if (stage.getBoundingClientRect().top < -4 || stage.getBoundingClientRect().bottom > window.innerHeight + 4) stage.scrollIntoView({ behavior: 'auto', block: 'start' });
-  resize(); weldCam();
+  resize(); applyViewControls(); weldCam(); viewFollow();
   $('intro').hidden = true; $('btnFinish').disabled = false; $('btnStart').disabled = true; $('btnClear').disabled = true;
   $('evalSec').hidden = true;
   if (document.activeElement) document.activeElement.blur();
   if (S.proc === 'oxi') { toast(isTouch ? 'Acenda: Acetileno → Acender → Oxigênio. Preaqueça a borda até o vermelho-cereja e segure O₂ corte para cortar.' : 'Acenda: C (acetileno) → I (acender) → O (oxigênio). Preaqueça a borda até o vermelho-cereja e segure Espaço para o O₂ de corte.', 5200); return; }
   if (vOn()) { toast(vPassToast(), MP.slagPend ? 6000 : 4600); return; }
+  if (prepApplies() && prepCleanAt(L / 2) < 0.6 && PREP.cov < 0.6) { toast('Chapa sem esmerilhar: a carepa e o óleo causam poros e falta de fusão. Use Preparar chapa antes de soldar.', 4400); return; }
   toast(isTouch ? 'Toque e segure na chapa e arraste pela junta, ou use Gatilho e Avançar. A marca de giz indica início e fim.' : 'Pressione e segure sobre a chapa para abrir o arco e arraste pela junta. A marca de giz indica início e fim.', 4200);
 }
 function finishPass() {
   if (!S.armed) return;
   if (S.arcOn) quench('finish');
   S.armed = false; S.done = true; S.autoFinishAt = -1;
-  controls.enabled = true; lockMachine(false);
+  controls.enabled = true; lockMachine(false); applyViewControls(); torchGhost();
   Object.keys(hold).forEach(k => hold[k] = false); pointerId = null;
   document.querySelectorAll('.pads .held').forEach(b => b.classList.remove('held'));
   stage.classList.remove('armed'); document.body.classList.remove('welding'); canvas.style.touchAction = isTouch ? 'pan-y' : 'none';
-  ['hudTL', 'hudArc', 'hudBottom', 'pads', 'hudStatus', 'bSound'].forEach(id => $(id).hidden = true);
+  ['hudTL', 'hudArc', 'hudBottom', 'pads', 'hudStatus', 'bSound', 'bView'].forEach(id => $(id).hidden = true);
   $('btnFinish').disabled = true; $('btnStart').disabled = false; $('btnClear').disabled = false;
   $('helmet').classList.remove('on');
   overviewCam();
   if (S.proc === 'oxi' && O.flame !== 'off') oxEvent('naoDesligou');
-  evaluate();
+  if (S.proc !== 'oxi' && S.arcTime > 1) { S.hot = 1; S.heat = 1; }
+  evaluate(); coolUI();
 }
 
 // ---------- oxicorte: estado, gases, preaquecimento e corte ----------
@@ -3268,6 +3768,7 @@ function oxiUI() {
   $('hIK').textContent = on ? 'Chama' : 'Corrente'; $('hVK').textContent = on ? 'O₂ · C₂H₂' : 'Tensão';
   $('wkDial').style.display = on ? 'none' : '';
   if (oxyKit) oxyKit.K.visible = on;
+  prepUI();
 }
 function oxiStatus() {
   const H = O.H[binOf(S.x)] || 0;
@@ -3354,6 +3855,7 @@ const DEF = {
   inclusao: { n: 'Inclusão de escória', iso: '301', crit: true, cause: 'A escória do passe anterior não foi removida e ficou presa entre os passes.', fix: 'Antes de cada novo passe, remova a escória com picadeira e escova de aço (botão Remover escória).', tags: ['multipasse', 'escoria'] },
   enchimento: { n: 'Chanfro não preenchido', iso: '511', cause: 'O acabamento ficou abaixo da face da chapa: faltou um passe de enchimento ou o acabamento foi rápido demais.', fix: 'Encha o chanfro até cerca de 1 mm abaixo da face antes do acabamento e avance mais devagar no acabamento.', tags: ['espessura', 'multipasse'] },
   bordas: { n: 'Bordas do chanfro sem cobrir', iso: '511', cause: 'O acabamento ficou estreito ou deslocado e não cobriu as arestas do chanfro (cerca de 1,5 mm de cada lado).', fix: 'No acabamento use zigue-zague ou meia-lua cobrindo as bordas, com pausa curta em cada lado.', tags: ['multipasse', 'espessura'] },
+  carepa: { n: 'Chapa sem limpeza (carepa e óleo)', iso: '2011 / 401', cause: 'A carepa de laminação, a ferrugem e o óleo da superfície não foram removidos antes de soldar: liberam gases (porosidade) e óxidos que atrapalham a fusão nas bordas.', fix: 'Antes de soldar, use Preparar chapa: esmerilhe ~15 mm de cada lado da junta até aparecer o metal brilhante (só a camada de impurezas, sem desbastar a chapa).', tags: ['poros', 'fusao'] },
   oxidacao: { n: 'Oxidação (cor de revenido)', iso: '610', cause: 'A proteção de argônio foi deficiente e o inox ficou cinza escuro, sinal de oxidação.', fix: 'Use argônio 100% na vazão da EPS e mantenha o bocal perto da peça.', tags: ['gas', 'tig'] },
 };
 const DEF0 = {};
@@ -3563,6 +4065,7 @@ function evaluate() {
     if (p.fil && Math.abs(g.fg.legF - g.fg.legW) / g.fg.leg > p.eqTol) F.pernas[i] = true;
     if (!vj && !tigAuto() && (g.h < p.h0 * (S.proc === 'tig' ? 0.4 : 0.3) || (p.fil && i > 2 && i < L - 3 && (g.fg.throatEff < 0.82 * p.leg0 / SQ2 || Math.min(g.fg.legF, g.fg.legW) < 0.78 * p.leg0)))) F.concavidade[i] = true;
     if (S.proc === 'tig' && g.gq < 0.65) F.oxidacao[i] = true;
+    if (prepApplies() && prepCleanAt(i) < 0.6) F.carepa[i] = true;
   }
   // poros dentro da junta
   const pores = S.pores.filter(po => po.x >= 0 && po.x < L && geo[Math.floor(po.x)] && !geo[Math.floor(po.x)].burn);
@@ -3594,7 +4097,7 @@ function evaluate() {
   const descont = clamp(100 - mmOf('falha') * 2.5 - inter.length * 8 - (S.crater && S.x >= L - 2 ? 12 : 0) - mmOf('mordedura') * 0.8 - mmOf('fusao') * 1.2
     - mmOf('desvio') * 0.6 - mmOf('sobreposicao') * 0.8 - runs(F.perfuracao).length * 35 - S.tungEvents.length * 20 - mmOf('reforco') * 0.4
     - mmOf('concavidade') * 0.6 - mmOf('pernas') * 0.7 - mmOf('oxidacao') * 0.3 - (S.spatter > 40 ? 8 : 0)
-    - mmOf('raiz_falta') * 1.2 - mmOf('raiz_excesso') * 0.5 - mmOf('fusao_lat') * 1.2 - mmOf('inclusao') * 1.0 - mmOf('enchimento') * 0.8 - mmOf('bordas') * 0.6, 0, 100);
+    - mmOf('raiz_falta') * 1.2 - mmOf('raiz_excesso') * 0.5 - mmOf('fusao_lat') * 1.2 - mmOf('inclusao') * 1.0 - mmOf('enchimento') * 0.8 - mmOf('bordas') * 0.6 - mmOf('carepa') * 0.15, 0, 100);
   let setSum = 0;
   const setNotes = [];
   p.controls.forEach(c => {
@@ -3713,6 +4216,7 @@ function renderTips(c) {
   }
   if (coverage < 0.9) add(1.6, `<b>Junta incompleta</b> (${Math.round(coverage * 100)}%): solde de uma marca de giz à outra e retome o arco sobre o fim do cordão.`);
   if (has('perfuracao')) add(1.8, '<b>Furo / perfuração:</b> mantenha a velocidade de avanço e não pare a tocha sobre a poça (cerca de 4,5 s no mesmo ponto abre um furo); se o problema for avanço lento, reduza a corrente ou avance mais rápido.');
+  if (has('carepa')) add(1.4, `<b>Chapa sem limpeza</b> (${Math.round(PREP.cov * 100)}% esmerilhada): antes do passe use Preparar chapa e passe o disco ~15 mm de cada lado da junta até o metal brilhar; a carepa e o óleo geram poros e falta de fusão.`);
   if (has('cratera')) add(0.6, '<b>Cratera:</b> no fim, pare o avanço meio segundo antes de soltar o gatilho.');
   if (S.interrupts.length) add(0.5, `<b>Reinícios (${S.interrupts.length}):</b> mantenha o gatilho pressionado do início ao fim.`);
   if (p.vj) vTips(add, c);
@@ -3722,7 +4226,7 @@ function renderTips(c) {
   el.innerHTML = tips.length ? `<h3>Foque nisto no próximo passe</h3><ol>${tips.slice(0, 3).map(t => `<li>${t.html}</li>`).join('')}</ol>`
     : '<h3>Muito bem</h3><ol><li>Regulagem e técnica dentro da EPS. Tente outra posição (' + (P().fil ? '1F a 4F, ou os chanfros 1G a 4G' : '2G, 3G, 4G ou os filetes 1F a 4F') + ') ou outro processo.</li></ol>';
 }
-const DEFCOL = { raiz_falta: '#ff3b30', raiz_excesso: '#ffd98a', fusao_lat: '#f2c14e', inclusao: '#ff6b5e', enchimento: '#ffd98a', bordas: '#ffd98a', falha: '#ff6b5e', perfuracao: '#ff3b30', fusao: '#f2c14e', desvio: '#f2c14e', mordedura: '#ff9147', sobreposicao: '#e07a5f', reforco: '#ffd98a', concavidade: '#ffd98a', pernas: '#8ec5ff', oxidacao: '#9aa3ad', poros: '#ffffff', reinicio: '#ff6b5e', cratera: '#ff6b5e', tungstenio: '#ff3b30' };
+const DEFCOL = { carepa: '#c08a5a', raiz_falta: '#ff3b30', raiz_excesso: '#ffd98a', fusao_lat: '#f2c14e', inclusao: '#ff6b5e', enchimento: '#ffd98a', bordas: '#ffd98a', falha: '#ff6b5e', perfuracao: '#ff3b30', fusao: '#f2c14e', desvio: '#f2c14e', mordedura: '#ff9147', sobreposicao: '#e07a5f', reforco: '#ffd98a', concavidade: '#ffd98a', pernas: '#8ec5ff', oxidacao: '#9aa3ad', poros: '#ffffff', reinicio: '#ff6b5e', cratera: '#ff6b5e', tungstenio: '#ff3b30' };
 function drawProfile() {
   if (lastEval && lastEval.oxi) return drawProfileOxi(lastEval);
   const e = lastEval, p = e.p || PROC[e.proc], svg = $('eProfile'), fil = !!p.fil;
@@ -3876,6 +4380,7 @@ function vTips(add, c) {
 function passTextShort(x) { const d = x.defects.filter(dd => dd.k !== 'respingos'); return d.length ? d.map(dd => DEF[dd.k].n.toLowerCase()).join(', ') : 'sem descontinuidades'; }
 // barra da junta na avaliação: passes feitos, nota de cada um e o próximo
 function renderMP() {
+  coolUI();
   const el = $('eJoint'); if (!el) return;
   const on = mpOn() && MP.passes.length > 0; el.hidden = !on;
   $('btnAgain').textContent = !on ? 'Novo passe' : MP.done ? 'Nova junta' : 'Próximo passe: ' + nextLabel();
@@ -4092,7 +4597,7 @@ function drawDone() {
       const band = 0.9 + 0.1 * Math.sin(b * 2.3 + li * 1.3), c = doneTint(layers[li].proc, li, layers.length); _c.setRGB(c[0] * band, c[1] * band, c[2] * band); doneIM.setColorAt(n, _c); n++; cnt++;
     }
     const tl = layers[layers.length - 1], g = tl.gs[b];
-    if (MP.slagLeft && tl.slag && g && !g.burn) { const e = vEll(g), vv = 0.85 + 0.15 * Math.sin(b * 1.7) * Math.sin(b * 0.37); setInst(doneSlagIM, ns, g.x * MM, e.y * MM, g.lat * MM, 1.45 * MM, (e.b + 0.35) * 1.12 * MM, e.a * 1.04 * MM, 0, -0.2); if (tl.proc === 'mig') _c.setRGB(0.2 * vv, 0.2 * vv, 0.2 * vv); else _c.setRGB(0.36 * vv, 0.29 * vv, 0.22 * vv); doneSlagIM.setColorAt(ns, _c); ns++; }
+    if (MP.slagLeft && tl.slag && g && !g.burn) { const e = vEll(g), vv = 0.85 + 0.15 * Math.sin(b * 1.7) * Math.sin(b * 0.37); setInst(doneSlagIM, ns, g.x * MM, e.y * MM, g.lat * MM, 1.45 * MM, (e.b + 0.35) * 1.12 * MM, e.a * 1.04 * MM, 0, -0.2); if (tl.proc === 'mig') _c.setRGB(0.04 * vv, 0.034 * vv, 0.028 * vv); else _c.setRGB(0.065 * vv, 0.048 * vv, 0.036 * vv); doneSlagIM.setColorAt(ns, _c); ns++; }
     // cor de revenido nas faces da chapa, ao lado do chanfro: mais passes, faixa mais larga e mais escura
     if (MP.Acum[b] > 0.5 && b >= B0 - 4 && b < B0 + L + 4) {
       const k = Math.min(1, layers.length / 4), wv = (2 + 4 * k) * MM, gx = (b + X0 + 0.5) * MM;
@@ -4269,9 +4774,22 @@ $('rngAng').addEventListener('input', e => setAngle(+e.target.value));
 $('rngWork').addEventListener('input', e => setWork(+e.target.value));
 $('btnStart').addEventListener('click', startPass);
 $('btnFinish').addEventListener('click', finishPass);
-$('btnClear').addEventListener('click', () => { mpReset(); resetPass(); S.done = false; $('evalSec').hidden = true; if (vOn()) { renderEPS(); renderMachine(); } renderMP(); });
+$('btnClear').addEventListener('click', () => { if (PREP.on) finishPrep(true); if (COOL.on) endCool(true); prepReset(); mpReset(); resetPass(); S.done = false; $('evalSec').hidden = true; if (vOn()) { renderEPS(); renderMachine(); } renderMP(); });
 $('btnAgain').addEventListener('click', () => { $('stage').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' }); startPass(); });
 $('btnSlag').addEventListener('click', () => { S.slagRemoved = true; S.slagAnim = 1; $('btnSlag').hidden = true; if (MP.slagLeft) { MP.slagLeft = false; renderMP(); if (ok3d) drawDone(); } });
+$('btnPrep').addEventListener('click', () => { if (PREP.on) finishPrep(); else startPrep(); });
+$('bPrepDone').addEventListener('click', () => finishPrep());
+$('btnCool').addEventListener('click', startCool);
+$('bSkipCool').addEventListener('click', () => endCool(true));
+$('bView').addEventListener('click', cycleView);
+$('chkScale').checked = S.scaleOn;
+function setScale(on) { // chapa suja (esmerilhar) x chapa já limpa: sem carepa, sem esmerilhadeira e sem penalidade
+  if (PREP.on && !on) finishPrep(true);
+  S.scaleOn = !!on; store.scale = S.scaleOn; saveStore(); PREP.dirty = true; prepUI();
+}
+$('chkScale').addEventListener('change', e => setScale(e.target.checked));
+document.querySelectorAll('#prepChoice button').forEach(b => b.addEventListener('click', () => setScale(b.dataset.v === 'suja')));
+setView(S.view, true);
 $('btnDefQuiz').addEventListener('click', () => { showTab('quiz'); startQuiz('meus'); });
 $('rngSec').addEventListener('input', e => drawSection(+e.target.value));
 $('btnReset').addEventListener('click', () => { store = { best: {}, hist: [], quiz: {} }; saveStore(); renderBest(); renderHist(); });
@@ -4290,8 +4808,11 @@ if (ok3d) {
     requestAnimationFrame(loop);
     const raw = now - last, dt = Math.min(0.05, raw / 1000); last = now;
     // fora da tela (lendo a avaliação, aba de quiz) e sem passe em andamento: não gasta GPU nem bateria
-    if (!S.armed && (!stageVisible || $('pane-sim').hidden) && !(S.slagAnim > 0)) return;
+    if (!S.armed && !PREP.on && !COOL.on && (!stageVisible || $('pane-sim').hidden) && !(S.slagAnim > 0)) return;
     if (S.armed && !window.__freeze) stepSim(dt); // __freeze: só para capturas automáticas
+    if (PREP.on && !window.__freeze) prepStep(dt);
+    if (COOL.on && !window.__freeze) coolStep(dt);
+    steamStep(dt);
     updateVisuals(dt); updateCamera(dt); updateHUD();
     GFX.frame++;
     if (spotLight && renderer.shadowMap.enabled) {
@@ -4306,12 +4827,17 @@ if (ok3d) {
   $('selGfx').addEventListener('change', e => { GFX.pref = store.gfx = e.target.value; saveStore(); applyGfx(GFX.pref === 'auto' ? autoTier() : GFX.pref); toast('Gráficos: ' + e.target.selectedOptions[0].textContent + (GFX.pref === 'auto' ? ' (' + GFX.tier + ')' : '') + '.'); });
 } else { renderMachine(); $('btnStart').disabled = true; }
 window.__sim = {
+  // v8: preparação com esmerilhadeira, resfriamento na água e visão da câmera
+  prep: { get PREP() { return PREP; }, start: () => startPrep(), finish: q => finishPrep(q), step: dt => prepStep(dt), paint: (x, s, dt) => prepPaint(x, s, dt || 0.1), all: v => prepAll(v), reset: () => prepReset(), enable: v => setScale(v), cleanAt: x => prepCleanAt(x), get cov() { if (PREP.dirty) prepRecalc(); return PREP.cov; }, get grinder() { return PREP.grinder; } },
+  cool: { get COOL() { return COOL; }, start: () => startCool(), step: dt => coolStep(dt), end: sk => endCool(sk), ok: () => coolOK() },
+  view: { set: v => setView(v), cycle: () => cycleView(), get: () => S.view, front: () => frontCamGoal(), get ghost() { return ghostOn; } },
   // oxicorte (também para o Arduino): válvulas, acendedor, alavanca do O₂ de corte e sequências completas
   oxi: { O, OXT, flameType, valve: (g, open) => oxiValve(g, open), ignite: () => oxiIgnite(), lever: on => oxiLever(on), light: () => { oxiValve('c', true); oxiIgnite(); oxiValve('o', true); }, shutdown: () => { oxiLever(false); oxiValve('o', false); oxiValve('c', false); } },
   // entrada genérica (Arduino): x e lateral em mm, ângulo de avanço, distância, inclinação lateral e gatilho/alavanca
   input: o => { if (o.x != null) S.tx = clamp(o.x, X0 + 2, X0 + NB - 3); if (o.lat != null) S.tlat = clamp(o.lat, -15, 15); if (o.angle != null) setAngle(o.angle); if (o.dist != null) S.arc = clamp(o.dist, 0, P().gMax); if (o.work != null) setWork(o.work); if (o.on === true) strike(); else if (o.on === false) quench('release'); },
   lookAt: (tg, pos) => { camGoal = null; followMode = false; controls.target.set(tg[0], tg[1], tg[2]); camera.position.set(pos[0], pos[1], pos[2]); controls.update(); },
   toWorld: (x, y, z) => { const v = J.localToWorld(V3(x * MM, y * MM, z * MM)); return [v.x, v.y, v.z]; },
+  get tools() { return tools; }, get rod() { return rod; },
   holes: () => S.holes, viewAt: (x, off, lat) => { camGoal = null; followMode = false; const tg = J.localToWorld(V3(x * MM, 0, (lat || 0) * MM)); controls.target.copy(tg); camera.position.copy(J.localToWorld(V3(x * MM + off[0], off[1], off[2]))); controls.update(); }, P, get lastEval() { return lastEval; }, FILPOS, PF, centers: (proc, pos, pass) => { const q = isFil(pos) ? PF[proc + '-' + pos] : pass ? PV[proc + '-' + pass] : PROC[proc]; return { settings: centerSettings({ proc, epsO: q.epsO }), v0: q.v0, speed: q.speed, arc: q.arc, arc0: q.arc0, angle: q.angle, work: q.work || [45, 45] }; }, setWork: a => setWork(a), mp: { get MP() { return MP; }, PV, VJ, setJoint, setMode, drawDone, vWidth, vTopOf, get doneCount() { return doneIM ? doneIM.count : 0; }, get rootCount() { return rootIM ? rootIM.count : 0; } }, S, bins, evaluate, finishPass, startPass, stepSim, settings, gfx: () => GFX, get audio() { return { ctx: actx, AU }; }, get renderer() { return renderer; }, get scene() { return scene; }, get camera() { return camera; } };
 };
 window.__simBoot();
