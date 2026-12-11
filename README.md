@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8
+# Simulador de Soldagem SENAI · v8.1
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -11,7 +11,13 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MIG**: arame tubular E71T-1C, com escória (solde puxando e remova a escória).
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
-- **Oxicorte**: regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+- **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.1
+
+- **Escamas na vertical (3G)**: as escamas do cordão agora têm forma de "V/meia-lua" apontando no sentido do avanço, com relevo e sombra, iguais às da posição plana (1G/2G), em todos os processos e nos dois tipos de junta. Revisão de todas as posições (1G–4G e 1F–4F) e processos, com ajustes de consistência.
+- **Esmerilhadeira remasterizada**: disco de lamelas com rótulo e desfoque de movimento, proteção, corpo com rótulo e cabo lateral; faíscas tangentes ao disco que esfriam de amarelo a vermelho, deixam rastro, estouram e quicam na bancada; som com partida, zumbido do motor, desaceleração e ruído de contato que varia com a pressão; a chapa perde a carepa e as manchas de óleo e revela metal brilhante com riscos finos na direção da passada. Ocupa menos da tela. A opção **Chapa já limpa** agora mostra metal recém-esmerilhado e brilhante.
+- **Oxicorte em várias posições**: plana (1G), horizontal em chapa vertical (2G), vertical (3G, descendo ou subindo) e sobrecabeça (4G). Cada posição muda a pose do maçarico, a câmera, o sentido das faíscas e da escória (que caem pela gravidade), o som e a avaliação (tolerância de velocidade e de ângulo, esquadro, estrias, borra presa embaixo). Na sobrecabeça há aviso de segurança e penalidade por causa da escória caindo sobre o operador.
 
 ## Novo na v8
 
