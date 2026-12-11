@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.1
+# Simulador de Soldagem SENAI · v8.2
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,12 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.2
+
+- **Cordões com textura mais real**: escamas com relevo tridimensional (cristas e vales com sombra própria), micro-rugosidade metálica e brilho especular de contraste, variação natural de uma escama para a outra (espaçamento, curvatura e altura), pés do cordão molhando a chapa, ZTA com cores de revenido graduais (palha, dourado, roxo e azul, do cordão para fora) e escória do MIG e do eletrodo escura, áspera e fosca, bem diferente do metal limpo que aparece depois da picagem. Vale para MIG, MAG, TIG e eletrodo, em 1G–4G e 1F–4F, junta reta ou em V, passe único ou multipasse, inclusive filetes e as "moedinhas" do TIG.
+- **Suporte das chapas fora da frente**: na sobrecabeça (4G, 4F e oxicorte 4G) o braço e a garra agora seguram a chapa pela ponta e pelo lado, e não atrás da junta. Poça, junta e cordão ficam livres nas visões Frente, Lateral e Livre durante todo o passe, sem tampar a câmera.
+- **Regulagem requerida por passe** (raiz, enchimento e acabamento): ao lado de cada comando da máquina aparecem a faixa da EPS do passe atual e um indicador (✓ dentro, ↑ ↓ fora, com faixa verde sob o controle); um cartão no topo lista o que ajustar antes de iniciar e o que vale durante o passe; ao avançar para o próximo passe, o cartão destaca o que mudar na máquina; a ficha EPS ganhou uma tabela com os três passes. As faixas são as mesmas usadas na avaliação. Funciona no celular.
 
 ## Novo na v8.1
 
