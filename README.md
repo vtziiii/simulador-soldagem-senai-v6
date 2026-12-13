@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.2
+# Simulador de Soldagem SENAI · v8.3
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,15 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.3
+
+- **Cordões no estilo do modelo 3D de referência, mais fiéis à solda real**: cada escama agora é a borda de trás da poça solidificada (centro atrasado e pontas abertas para o sentido do avanço), com perfil "dente de serra" (sobe rápido depois do vinco e desce devagar), vinco fino e escuro entre escamas, altura diferente de uma escama para outra e irregularidade própria de cada processo. Os cordões refletem uma luz neutra de estúdio, então o metal se lê como aço/inox, sem o laranja das cortinas.
+- **TIG em inox (padrão do processo)**: "moedas empilhadas" nítidas, prata clara com película fina de óxido (palha/dourado) que vai a violeta e azul nas bordas e quando o calor sobe; ZTA do inox em faixas graduais (azul junto ao pé → violeta → bronze → dourado → palha); pés estreitos e sem respingos; autógeno mais liso. Vale na horizontal, na vertical e nos filetes.
+- **MAG**: escamas cheias e contínuas, aço cinza com manchas azuladas, "casca de laranja" fina, ilhas de silicato vítreo escuro menores e ZTA com óxido azul-escuro junto ao pé e faixa marrom.
+- **MIG (tubular)**: escória escura, fosca e craquelada antes da picagem; depois, metal claro com escamas regulares e restos de escória presos nos vincos e nas bordas; ZTA com fuligem.
+- **Eletrodo revestido**: escamas grossas, espaçadas e irregulares, manchas azuladas de óxido, vincos e bordas marrons com restos de escória, escória marrom pesada antes de picar, ZTA com fuligem.
+- **Vertical (3G/3F)**: com tecimento, as escamas viram "V/triângulo" bem aberto e marcado, como na referência; no passe reto continuam em meia-lua.
 
 ## Novo na v8.2
 
