@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.3
+# Simulador de Soldagem SENAI · v8.4
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,13 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.4
+
+- **Cordão se formando ao vivo com relevo de verdade**: cada escama agora sobe e desce na própria geometria do cordão (não é só textura), com sombra funda entre uma e outra e o perfil visível de lado. A mão instável (velocidade que oscila, distância ou ângulo fora da faixa) deixa escamas desiguais e mais altas; a mão firme deixa escamas regulares. No multipasse, a raiz e os enchimentos já depositados mantêm o mesmo relevo.
+- **Poça e lente da máscara**: o metal recém-solidificado fica laranja/vermelho e esfria para cinza ao longo de alguns centímetros atrás da poça. Com o arco aberto a cena escurece e só a poça e o entorno ficam visíveis, como pela lente da máscara; a tonalidade vai de 9 a 13 (ou sem lente) com − e + no topo da cena e fica guardada.
+- **Medidores de técnica ao vivo**: barra compacta embaixo da cena com faixas vermelho/amarelo/verde e marcador para avanço (mm/s), bico-peça ou arco (mm), mira (desvio lateral da junta, mm), ângulo de avanço (empurrando/puxando) e, nos filetes, ângulo de trabalho. As faixas são as mesmas da avaliação do processo, posição e passe. No topo aparece a precisão de trajetória (%). No celular em pé a barra fica em uma coluna, sem tampar a poça.
+- **Câmera**: a visão Frente continua acompanhando a poça; o botão ⌖ re-centraliza a câmera a qualquer momento.
 
 ## Novo na v8.3
 
