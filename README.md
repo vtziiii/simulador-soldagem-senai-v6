@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.5
+# Simulador de Soldagem SENAI · v8.6
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,12 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.6
+
+- **Cordão com textura por processo**: TIG com escamas marcadas, nítidas e regulares, e acabamento polido e brilhante; MIG (arame tubular), depois de remover a escória, com superfície mais lisa e escamas suaves; MAG (arame maciço) com marcas em anel, menos nítidas que as do TIG, e cordão mais alto. O eletrodo revestido continua igual.
+- **Anel-guia de ritmo verde vivo**: o anel que marca o ritmo do avanço ficou verde vibrante, mais visível através da lente e do clarão do arco, e continua aparecendo mesmo quando o soldador está no ritmo.
+- A poça fluida, o movimento da tocha e os demais recursos da v8.5 continuam iguais.
 
 ## Novo na v8.5
 
