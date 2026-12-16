@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.4
+# Simulador de Soldagem SENAI · v8.5
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,14 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.5
+
+- **Poça fluida que segue a tocha**: a poça acompanha a tocha com um pequeno atraso (inércia), estica no sentido do avanço quando a tocha anda rápido, alarga quando a tocha para e incha do lado em que ela demora no tecimento. O ponto do arco é pequeno e branco, o líquido é amarelo-alaranjado com reflexos, e a borda desce em menisco até as chapas.
+- **Cordão formado pelo movimento**: a largura, a altura, o caminho e a posição das escamas seguem a velocidade, as pausas e o tecimento da tocha (chicote, círculos/E, triângulos/zigue-zague, reto puxando ou empurrando). No tecimento vertical, as escamas formam o V.
+- **Acabamento da v8.4 mantido**: o cordão pronto usa os mesmos materiais, cores e escamas em relevo da v8.4 (TIG inox dourado, MIG com escória, MAG com silicato, eletrodo), agora com a forma dada pelo movimento.
+- **Brilho de resfriamento**: com o arco aberto, o cordão recém-solidificado logo atrás da poça fica laranja-amarelado e esfria para laranja, vermelho e apagado ao longo de uns 18 mm.
+- Vale para MIG, MAG, TIG (poça mais calma) e eletrodo, em todas as posições e no multipasse. O oxicorte não muda.
 
 ## Novo na v8.4
 
