@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.7
+# Simulador de Soldagem SENAI · v8.8
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,15 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.8
+
+- **Movimento da tocha feito pelo aluno:** o zigue-zague, a meia-lua e o chicote agora são feitos à mão (dedo, mouse, teclado ou Arduino). A tocha não oscila nem avança sozinha. O movimento automático continua só como opção de demonstração ("Movimento automático"), desligada por padrão. O cordão responde ao movimento real: o zigue-zague à mão alarga o cordão.
+- **Arrasto 1:1 no celular:** o dedo arrasta a tocha a partir de onde ela está, sem ela pular para baixo do dedo.
+- **Escamas mais finas:** os cordões não têm mais o aspecto de mola com anéis grossos e altos; as escamas ficam finas e rasas em todas as posições. Continuam com mais relevo no TIG que no MAG, e no MAG que no MIG.
+- **Poça rente ao cordão:** a poça fica na altura do cordão que ela continua, na ponta dele, seguindo a junta; cor menos saturada, com centro amarelo-claro.
+- **Sem escória sobre o metal líquido:** a escória não cobre a ponta do cordão que ainda está sob a poça.
+- O anel de ritmo verde e os demais recursos continuam iguais.
 
 ## Novo na v8.7
 
