@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.6
+# Simulador de Soldagem SENAI · v8.7
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,14 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.7
+
+- **Filetes (1F a 4F):** cordão distribuído por igual entre as duas chapas, com pernas iguais e perfil mais liso quando a técnica está correta; mirar fora do canto ou mudar o ângulo de trabalho ainda deixa as pernas desiguais, e a nota cobra isso.
+- **Pausa ou avanço lento no filete:** o metal em excesso se espalha ao longo da junta e o volume satura, então a elevação fica moderada, sem as escamas enormes de antes. O desenho limita a elevação, mas a avaliação usa a altura física, então pausas longas continuam perdendo nota.
+- **Chanfro em V:** o depósito fica centrado no chanfro e o reforço tem limite moderado nos passes de enchimento e acabamento.
+- **Poça de fusão:** nos filetes ela fica no canto da junta e segue o cordão, não a ponta do eletrodo quando a tocha está deslocada; no filete a superfície líquida enche o canto até os pés. Na chapa, a poça tem a largura do cordão e forma de gota alongada, com ondulação mais suave.
+- O restante (interface, selo SENAI, API window.__sim, Arduino, posições, oxicorte, esmerilhadeira, multipasse, chapa limpa e anel de ritmo verde) continua igual.
 
 ## Novo na v8.6
 
