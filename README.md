@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.8
+# Simulador de Soldagem SENAI · v8.9
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,13 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v8.9
+
+- **Poça seguindo a trajetória do cordão:** a poça acompanha o caminho que o cordão está fazendo, inclusive no zigue-zague e nas curvas feitos à mão, e fica orientada pela trajetória recente. Ela continua presa à ponta do cordão, sem a faixa escura entre a poça e o cordão recém-solidificado.
+- **Resfriamento mais curto atrás da poça:** logo atrás da poça o cordão está mais incandescente (branco-amarelado junto à poça, depois laranja vivo e vermelho) e esfria rápido até o cinza/prateado do metal sólido, a poucos milímetros da poça, em vez de ficar laranja por um trecho longo.
+- **Poça reagindo ao calor, ao chicote e à parada do arco:** a poça muda de tamanho e de brilho conforme o calor; no chicote ela esfria e apaga um pouco; ao apagar o arco ela encolhe enquanto esfria.
+- **Resfriamento da chapa:** ao levar a chapa para a água, as tochas e as ferramentas ficam paradas fora da água.
 
 ## Novo na v8.8
 
