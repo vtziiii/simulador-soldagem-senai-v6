@@ -1,4 +1,4 @@
-# Simulador de Soldagem SENAI · v8.9
+# Simulador de Soldagem SENAI · v9.0
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +12,12 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v9.0
+
+- **Conectar Arduino:** em **Mais opções** há o botão **Conectar Arduino**. Ele lê, pelo cabo USB, as linhas JSON (115200 baud) enviadas pelo Arduino do kit portátil e move a tocha do simulador: posição, lateral, distância, ângulos e gatilho. O estado da conexão aparece ao lado do botão; o mesmo botão desconecta. Se o cabo for removido, o simulador avisa e apaga o arco. Linhas incompletas ou inválidas são ignoradas.
+- **Navegador:** a conexão usa a Web Serial, disponível no Chrome ou no Edge de um computador. Em navegadores sem esse recurso (incluindo o Chrome do celular Android), o botão fica desativado e mostra um aviso.
+- Os demais recursos continuam iguais.
 
 ## Novo na v8.9
 
