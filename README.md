@@ -1,4 +1,4 @@
-# WeldForAll — Simulador de Soldagem SENAI · v9.3
+# WeldForAll — Simulador de Soldagem SENAI · v9.4
 
 **WeldForAll** junta o inglês *weld* (solda) com *for all* (para todos): "solda para todos", uma referência à acessibilidade.
 
@@ -14,14 +14,23 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MIG**: arame tubular E71T-1C, com escória (solde puxando e remova a escória).
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
+- **Eletrodo de carvão** (novo na v9.4), com dois modos: **Soldagem** (arco com eletrodo de carvão/grafite, CAW) e **Goivagem (arc-air)** (remoção de metal com eletrodo de carvão e ar comprimido, CAC-A).
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v9.4
+
+- **Novo processo "Carvão"** no seletor de processos, ao lado de MIG, MAG, TIG, Eletrodo e Oxicorte. Ao escolher **Carvão**, aparece o seletor **Soldagem / Goivagem (arc-air)**.
+- **Soldagem com eletrodo de carvão (CAW):** eletrodo de grafite em CC− (eletrodo negativo) e vareta de aço de adição. EPS: grafite Ø 6,4 mm, 60–85 A, arco de 6 a 9,5 mm, avanço de 2,5 a 3,5 mm/s, puxando, chapa de aço carbono de 4 mm em topo reto. O cordão é mais largo, mais plano e menos regular que o do TIG. Funciona nas posições 1G a 4G e 1F a 4F, no chanfro em V e no multipasse.
+- **Goivagem (arc-air, CAC-A):** eletrodo de grafite cobreado em CC+ (eletrodo positivo), com jato de ar comprimido que sopra o metal fundido. EPS para aço carbono com eletrodo Ø 6,4 mm: 300–400 A em CC+, ar de 5,5 a 6,9 bar (80–100 psi), eletrodo saindo de 50 a 150 mm da tocha, ângulo de 30° a 45° puxando e avanço de 6 a 10 mm/s. A goivagem abre um **canal em U** na chapa, com o metal fundido e a escória soprados para a frente em um jato de fagulhas. A avaliação mede profundidade, largura, continuidade e desvio do canal e aponta canal raso, fundo irregular, canal largo, borra e depósito de carbono. As dicas "Foque nisto" lembram os EPIs: protetor auricular, máscara, avental e luvas de raspa, além de ventilação. A goivagem vale para chapa plana nas posições 1G a 4G.
+- A ficha EPS, a avaliação e as dicas dos dois modos são lidas em voz alta pelos ícones 🔊. No ditado, **"processo carvão"** escolhe a soldagem com carvão e **"processo goivagem"** escolhe a goivagem. O controle pelo Arduino também funciona nos dois modos.
+- **Como soldar** ganhou um item sobre o eletrodo de carvão, e o áudio gravado desse texto foi refeito com a mesma voz.
+- Os demais recursos continuam iguais.
 
 ## Novo na v9.3
 
-- **Ícones de leitura ao lado dos textos:** cada bloco de texto tem um botão de alto-falante (🔊) ao lado do título para ouvir direto dali, mesmo com a opção **Voz** desligada: **Ficha EPS**, **Avaliação da solda**, **Dicas ("Foque nisto")**, **Como soldar**, **Mais opções**, **Sobre esta posição**, **Observações**, **Melhores notas**, **Detalhes da inspeção** e **Histórico**. Tocar inicia a leitura; tocar de novo interrompe.
-- **Voz neural gravada nos textos fixos:** **Como soldar** e **Mais opções** tocam áudio embutido com voz natural em português do Brasil — voz neural pt-BR Antonio (Microsoft, via edge-tts) — sem precisar de internet.
-- **Escolha melhor da voz do aparelho:** nos textos dinâmicos (EPS, avaliação, dicas, observações, posição, melhores notas, detalhes e histórico), o simulador prioriza vozes mais naturais em pt-BR disponíveis no dispositivo (Natural, Neural, Online, Google), com ritmo um pouco mais calmo (0,97).
-- **Caixa Voz mais limpa:** os controles de ditado pelo microfone, leitura automática ao fim do passe e **Parar** continuam em **Mais opções → Voz**, sem botões duplicados.
+- **Ícone de alto-falante ao lado dos textos:** um pequeno botão 🔊 fica ao lado de **Ficha EPS completa**, ao lado da **nota e do resultado** da avaliação, ao lado do título das dicas **Foque nisto** e ao lado de **Observações**. Toque no ícone para ouvir aquele texto. Toque de novo enquanto ele lê para parar; durante a leitura o ícone fica laranja e mostra um quadrado de parar.
+- Os ícones aparecem sempre, mesmo com a opção **Voz** desligada. Em navegadores que não leem em voz alta, eles ficam ocultos.
+- Em **Mais opções**, a caixa **Voz** continua com **🎤 Ditar**, **⏹ Parar**, a leitura automática da avaliação no fim do passe e o campo **Observações**. Os botões "Ler EPS" e "Ler avaliação" dessa caixa foram retirados, porque os ícones ao lado dos textos fazem o mesmo.
 - Os demais recursos continuam iguais.
 
 ## Novo na v9.2
