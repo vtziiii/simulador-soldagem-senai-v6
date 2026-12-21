@@ -1,4 +1,4 @@
-# WeldForAll — Simulador de Soldagem SENAI · v9.2
+# WeldForAll — Simulador de Soldagem SENAI · v9.3
 
 **WeldForAll** junta o inglês *weld* (solda) com *for all* (para todos): "solda para todos", uma referência à acessibilidade.
 
@@ -15,6 +15,14 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v9.3
+
+- **Ícones de leitura ao lado dos textos:** cada bloco de texto tem um botão de alto-falante (🔊) ao lado do título para ouvir direto dali, mesmo com a opção **Voz** desligada: **Ficha EPS**, **Avaliação da solda**, **Dicas ("Foque nisto")**, **Como soldar**, **Mais opções**, **Sobre esta posição**, **Observações**, **Melhores notas**, **Detalhes da inspeção** e **Histórico**. Tocar inicia a leitura; tocar de novo interrompe.
+- **Voz neural gravada nos textos fixos:** **Como soldar** e **Mais opções** tocam áudio embutido com voz natural em português do Brasil — voz neural pt-BR Antonio (Microsoft, via edge-tts) — sem precisar de internet.
+- **Escolha melhor da voz do aparelho:** nos textos dinâmicos (EPS, avaliação, dicas, observações, posição, melhores notas, detalhes e histórico), o simulador prioriza vozes mais naturais em pt-BR disponíveis no dispositivo (Natural, Neural, Online, Google), com ritmo um pouco mais calmo (0,97).
+- **Caixa Voz mais limpa:** os controles de ditado pelo microfone, leitura automática ao fim do passe e **Parar** continuam em **Mais opções → Voz**, sem botões duplicados.
+- Os demais recursos continuam iguais.
 
 ## Novo na v9.2
 
