@@ -1,4 +1,7 @@
-# Simulador de Soldagem SENAI · v9.0
+# WelUnio — Simulador de Soldagem SENAI · v9.1
+
+**WelUnio** junta o inglês *weld* (solda) com o latim *unio* (união): a união pela solda.
+
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
 
@@ -12,6 +15,12 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v9.1
+
+- **Novo nome: WelUnio.** O simulador agora se chama **WelUnio — Simulador de Soldagem SENAI**. O nome aparece no título da página e no topo da tela, com "Simulador de Soldagem SENAI" como subtítulo. O selo SENAI continua igual.
+- **Atalho da tela inicial com o novo nome:** o atalho passa a se chamar **WelUnio**. No Android, se você já tinha o atalho, remova-o e adicione de novo (Chrome → ⋮ → Adicionar à tela inicial) para ver o nome novo.
+- Os demais recursos continuam iguais.
 
 ## Novo na v9.0
 
