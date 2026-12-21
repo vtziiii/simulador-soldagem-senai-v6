@@ -1,6 +1,6 @@
-# WelUnio — Simulador de Soldagem SENAI · v9.1
+# WeldForAll — Simulador de Soldagem SENAI · v9.2
 
-**WelUnio** junta o inglês *weld* (solda) com o latim *unio* (união): a união pela solda.
+**WeldForAll** junta o inglês *weld* (solda) com *for all* (para todos): "solda para todos", uma referência à acessibilidade.
 
 
 Simulador 3D interativo (Three.js) da oficina de soldagem do SENAI, em um único arquivo HTML.
@@ -15,6 +15,15 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v9.2
+
+- **Novo nome: WeldForAll.** O simulador agora se chama **WeldForAll — Simulador de Soldagem SENAI**. O nome aparece no título da página e no topo da tela, com "Simulador de Soldagem SENAI" como subtítulo e o selo SENAI. O atalho da tela inicial passa a se chamar **WeldForAll**; no Android, se você já tinha o atalho, remova-o e adicione de novo (Chrome → ⋮ → Adicionar à tela inicial) para ver o nome novo.
+- **Voz:** em **Mais opções**, marque **Voz: ler a EPS e a avaliação em voz alta**. Aparecem os botões **🔊 Ler EPS** (processo, posição, junta, ficha EPS e regulagem atual da máquina), **🔊 Ler avaliação** (nota, situação, notas por critério, dicas "Foque nisto" e descontinuidades), **🎤 Ditar** e **⏹ Parar**. Também há um botão **🔊 ouvir** ao lado de "Ficha EPS completa" e **🔊 Ouvir avaliação** na avaliação.
+- **Leitura automática:** com a voz ligada, a avaliação é lida em voz alta ao fim de cada passe.
+- **Ditado:** toque em **🎤 Ditar** e fale em português. Comandos: "ler EPS", "ler avaliação", "parar", "processo TIG" (MIG, MAG, eletrodo, oxicorte), "posição 2G" (1G a 4G e 1F a 4F), "corrente 120", "tensão 18", "arame 5", "vazão 12", "ângulo 10", "iniciar passe" e "finalizar passe". Comece com "observação …" para anotar uma observação; qualquer outra frase também é guardada em **Observações**. As observações aparecem na tela e são incluídas quando a EPS ou a avaliação é lida. "Apagar observações" limpa o campo.
+- **Requisitos da voz:** o Chrome do Android lê em voz alta e reconhece a fala. O ditado pede permissão para usar o microfone e precisa de conexão com a internet. Em navegadores sem ditado, o botão do microfone fica desativado com um aviso. A voz em português do Brasil depende das vozes instaladas no aparelho; se não houver, o navegador usa a voz padrão.
+- Os demais recursos continuam iguais.
 
 ## Novo na v9.1
 
