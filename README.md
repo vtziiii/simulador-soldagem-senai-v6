@@ -14,8 +14,14 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **MIG**: arame tubular E71T-1C, com escória (solde puxando e remova a escória).
 - **MAG**: arame maciço ER70S-6, sem escória (gás ativo, solde empurrando).
 - **TIG** e **Eletrodo revestido**.
-- **Eletrodo de carvão** (novo na v9.4), com dois modos: **Soldagem** (arco com eletrodo de carvão/grafite, CAW) e **Goivagem (arc-air)** (remoção de metal com eletrodo de carvão e ar comprimido, CAC-A).
+- **Eletrodo de carvão** (novo na v9.5), com dois modos: **Soldagem** (arco com eletrodo de carvão/grafite, CAW) e **Goivagem (arc-air)** (remoção de metal com eletrodo de carvão e ar comprimido, CAC-A).
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v9.5
+
+- **Canal em U 3D nítido e progressivo na goivagem (CAC-A)**: corrigido o uniforme de textura do shader da chapa (`uGvT`), a fórmula de recorte do fundo do canal e a malha da calha (seção em U com 7 pontos por bin, fundo escuro sombreado e paredes metálicas brilhantes), sobre chapa sólida sem carepa nem pontos de solda. O sulco abre progressivamente atrás do eletrodo, permanece visível na câmera padrão em celular (390 px) após encerrar o passe e funciona tanto no toque 1:1 quanto por `__sim.input`.
+- **Pontuação consistente em Soldagem (CAW) e Goivagem (CAC-A)**: calibrada a penetração base de CAW (`p0`), os parâmetros de 4F, o peso de regulagem (20%), a penalização de polaridade invertida, corrente/ar/velocidade/ângulo/arco fora da EPS e o impacto de defeitos. Defeitos críticos reprovam e somente técnica próxima da perfeita atinge 99–100.
+- **Voz 100% Microsoft Antonio Neural (`pt-BR-AntonioNeural`) em arquivos Opus estáticos (`audio/`)**: todos os textos fixos e dinâmicos do simulador — Como usar, Mais, Posição (1F–4F), EPS (todos os processos e posições), Avaliação, Dicas, Detalhes, Melhor nota, Histórico, Observações vazias e respostas do Ditado — são narrados pela voz masculina neural Antonio, montada a partir de 285 clipes distribuídos em 5 arquivos Opus (`audio/howto.js`, `more.js`, `pos.js`, `eps.js`, `bank.js`), reduzindo o `index.html` de 1,47 MB para 624 KB. Somente texto livre digitado ou ditado pelo usuário em Observações recorre ao `speechSynthesis` do aparelho, priorizando voz masculina `pt-BR`.
 
 ## Novo na v9.4
 
