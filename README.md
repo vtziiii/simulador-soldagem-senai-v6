@@ -1,4 +1,4 @@
-# WeldForAll — Simulador de Soldagem SENAI · v9.4
+# WeldForAll — Simulador de Soldagem SENAI · v9.6
 
 **WeldForAll** junta o inglês *weld* (solda) com *for all* (para todos): "solda para todos", uma referência à acessibilidade.
 
@@ -16,6 +16,12 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **TIG** e **Eletrodo revestido**.
 - **Eletrodo de carvão** (novo na v9.5), com dois modos: **Soldagem** (arco com eletrodo de carvão/grafite, CAW) e **Goivagem (arc-air)** (remoção de metal com eletrodo de carvão e ar comprimido, CAC-A).
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v9.6
+
+- **Tocha de goivagem a ar remodelada (CAC-A)**: a goivagem agora usa uma tocha inspirada nas Arcair K3000/K4000 — empunhadura de borracha serrilhada, isolador frontal preto resistente ao calor, cabeçote de liga de cobre inclinado ~15° com cabeça giratória, mandíbula inferior com 4 furos de ar (jato sob o eletrodo, ao longo dele), alavanca de aperto com mola, alavanca da válvula de ar e cabo concêntrico (corrente + ar) com conexão giratória. Texturas procedurais novas: serrilhado da empunhadura, cobre com desgaste e manchas de calor, eletrodo de grafite cobreado cuja ponta fica cinza (cobre descascado) e incandescente durante o arco, esfriando depois. O comprimento visível do eletrodo segue a sobra (stickout) regulada. A soldagem com eletrodo de carvão mantém o porta-grafite simples.
+- **Início e fim da goivagem revisados**: botão **Ar da tocha** (tecla J) abre/fecha a válvula de ar, que começa aberta; o chiado do ar soa com a válvula aberta. O canal entra em rampa suave no início e sai em rampa limpa quando o arco é cortado levantando o eletrodo. Abrir o arco com o ar fechado gera o defeito *Arco aberto com o ar fechado* (reprova); espetar o eletrodo (arco ~0) gera *Eletrodo espetado ao abrir o arco* com um buraco no início; cortar o arco com o ar fechado ou finalizar o passe com o arco aberto gera *Borra no fim do canal*, sem rampa limpa. As rampas corretas não contam como canal raso.
+- **Canal sem borrões por cima**: o metal soprado pelo ar cai à frente e dos lados, longe do canal, que fica visível do início ao fim.
 
 ## Novo na v9.5
 
