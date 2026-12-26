@@ -1,6 +1,7 @@
 {
   "name": "WeldForAll — Simulador de Soldagem SENAI",
   "short_name": "WeldForAll",
+  "version": "9.7",
   "description": "Simulador de soldagem SENAI: MIG, MAG, TIG, eletrodo revestido e oxicorte, com EPS, inspeção e quizzes.",
   "lang": "pt-BR",
   "start_url": "./",

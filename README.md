@@ -1,4 +1,4 @@
-# WeldForAll — Simulador de Soldagem SENAI · v9.6
+# WeldForAll — Simulador de Soldagem SENAI · v9.7
 
 **WeldForAll** junta o inglês *weld* (solda) com *for all* (para todos): "solda para todos", uma referência à acessibilidade.
 
@@ -16,6 +16,14 @@ No Android, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** pa
 - **TIG** e **Eletrodo revestido**.
 - **Eletrodo de carvão** (novo na v9.5), com dois modos: **Soldagem** (arco com eletrodo de carvão/grafite, CAW) e **Goivagem (arc-air)** (remoção de metal com eletrodo de carvão e ar comprimido, CAC-A).
 - **Oxicorte** (posições 1G a 4G): regulagem de oxigênio e acetileno (acetileno nunca acima de 1 bar), tipo de chama pela mistura, bico pela espessura da chapa, ordem de acender e apagar, preaquecimento até o vermelho-cereja, alavanca do oxigênio de corte e avaliação própria dos defeitos de corte (ISO 9013) com dicas "Foque nisto".
+
+## Novo na v9.7
+
+- **Tocha de goivagem com carvão usando o modelo enviado por você**: a tocha da Goivagem (arc-air, CAC-A) agora é o modelo 3D (STL) que você mandou, com o cabeçote de mandíbulas, a alavanca com mola, a empunhadura e os cabos. O modelo foi simplificado para rodar leve no celular e recebeu acabamento de cobre no cabeçote, isolador preto e borracha na empunhadura e nos cabos. O eletrodo de grafite cobreado (com a ponta cinza que fica incandescente) continua o mesmo e fica preso nas mandíbulas, no mesmo lugar e ângulo de antes, e os 4 jatos de ar continuam saindo sob o eletrodo (botão **Ar da tocha**, tecla J). O eletrodo de carvão que vinha junto no arquivo foi retirado para não duplicar o eletrodo do simulador.
+- **Câmera da goivagem mais afastada**: a vista mostra a tocha inteira, inclusive no celular.
+- A **Soldagem** com eletrodo de carvão continua com o porta-grafite simples, e os demais processos não mudaram.
+- **Porosidade com cara de furo de verdade**: os poros abertos na superfície do cordão agora aparecem como pequenos furos, com interior escuro e rebaixado e borda um pouco mais clara/oxidada, tamanhos variados de cerca de 0,5 a 2 mm e distribuição em grupos aleatórios quando a porosidade acontece (por exemplo, sem gás ou com contaminação). O desenho usa um disco rente ao cordão com sombreado de cavidade (normal inclinada) e escurecimento, leve o bastante para o celular. Poros internos, como os cobertos pela escória, continuam invisíveis na superfície. As notas e as regras que geram a porosidade não mudaram.
+- **Acabamento com 3 a 5 cordões lado a lado**: em **Cordões de acabamento** dá para escolher 3, 4 ou 5 cordões (5 é o recomendado), tanto na soldagem completa do **chanfro em V** quanto no **topo reto**. A opção **1 cordão largo** mantém o acabamento de antes, e é a que vem marcada, para a soldagem completa continuar igual. No chanfro em V, os cordões de acabamento vêm depois da raiz e do enchimento. No topo reto, vem primeiro o passe de base e depois os cordões de acabamento. Cada cordão tem uma guia verde, no mesmo verde do anel de ritmo: um anel que anda com o ritmo e uma linha ao longo da junta na posição daquele cordão. Os cordões vizinhos devem se sobrepor de 30 a 50% e cobrir toda a largura, com uma pequena margem além de cada borda. A nota do acabamento premia de 3 a 5 cordões com sobreposição uniforme e cobertura completa, e desconta falhas entre cordões, bordas descobertas, mordedura nas bordas, sobreposição fora da faixa ou desigual e menos de 3 cordões numa junta larga. A orientação aparece na tela e é falada com a voz do Antonio (botão 🔊 ao lado do seletor, e durante o passe quando a voz está ligada).
 
 ## Novo na v9.6
 
